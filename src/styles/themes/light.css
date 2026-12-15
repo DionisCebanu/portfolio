@@ -1,0 +1,43 @@
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Backgrounds */
+  --color-background: #e5edf7;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #f1f5f9;
+  --color-surface-hover: #e2e8f0;
+  --color-surface-active: #dbeafe;
+
+  /* Text */
+  --color-text-primary: #172334;
+  --color-text-secondary: #526278;
+  --color-text-muted: #64748b;
+
+  /* Accent */
+  --color-accent: #356bc5;
+  --color-accent-hover: #2859a8;
+  --color-accent-text: #ffffff;
+
+  /* Borders */
+  --color-border: #cbd5e1;
+  --color-border-focus: #356bc5;
+
+  /* Status */
+  --color-success: #15803d;
+  --color-warning: #a16207;
+  --color-danger: #dc2626;
+  --color-info: #2563eb;
+
+  /* Operating system */
+  --color-desktop: #e5edf7;
+  --color-taskbar: #f1f5f9;
+  --color-window: #ffffff;
+  --color-window-header: #f1f5f9;
+  --color-overlay: rgba(15, 23, 42, 0.35);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.12);
+  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.16);
+}
