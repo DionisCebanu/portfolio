@@ -40,7 +40,7 @@ i18n
 
     supportedLngs: SUPPORTED_LANGUAGES,
 
-    ns: ['common'],
+    ns: ['common', 'desktop'],
 
     defaultNS: 'common',
 

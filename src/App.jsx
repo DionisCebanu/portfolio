@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next';
 
+import Desktop from './core/desktop/Desktop';
+
 import useTheme from './hooks/useTheme';
 import useLanguage from './hooks/useLanguage';
 
@@ -7,29 +9,19 @@ function App() {
   const { t } = useTranslation('common');
 
   const { theme, toggleTheme } = useTheme();
-
   const { language, toggleLanguage } = useLanguage();
 
   return (
-    <div style={{ padding: 'var(--spacing-lg)' }}>
-      <h1>{t('welcome.title')}</h1>
-
-      <p>{t('welcome.description')}</p>
-
-      <p>
-        {t('theme.label')}: {t(`theme.${theme}`)}
-      </p>
-
-      <p>
-        {t('language.label')}: {language.toUpperCase()}
-      </p>
-
+    <Desktop>
+      {/* Temporary testing controls */}
       <div
         style={{
+          position: 'absolute',
+          bottom: 'var(--spacing-md)',
+          left: 'var(--spacing-md)',
           display: 'flex',
           flexWrap: 'wrap',
-          gap: 'var(--spacing-sm)',
-          marginTop: 'var(--spacing-md)'
+          gap: 'var(--spacing-sm)'
         }}
       >
         <button
@@ -64,7 +56,7 @@ function App() {
           {language === 'en' ? 'FR' : 'EN'}
         </button>
       </div>
-    </div>
+    </Desktop>
   );
 }
 
