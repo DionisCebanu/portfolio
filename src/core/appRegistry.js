@@ -16,7 +16,7 @@ export const APP_REGISTRY = [
     id: 'about',
     labelKey: 'icons.about',
     icon: UserRound,
-    defaultPosition: { x: 24, y: 24 }
+    defaultPosition: { x: 350, y: 200 }
   },
   {
     id: 'projects',

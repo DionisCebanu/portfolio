@@ -1,12 +1,17 @@
 export default function DesktopIcon({
   icon: Icon,
   label,
+  position,
   onClick
 }) {
   return (
     <button
       type="button"
       className="desktop-icon"
+      style={{
+        left: position.x,
+        top: position.y
+      }}
       onClick={onClick}
     >
       <Icon

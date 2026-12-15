@@ -1,4 +1,6 @@
 .desktop-icon {
+  position: absolute;
+
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -17,6 +19,7 @@
 
   cursor: pointer;
   user-select: none;
+  pointer-events: auto;
 
   transition:
     background-color var(--transition-fast),
@@ -56,5 +59,12 @@
 @media (prefers-reduced-motion: reduce) {
   .desktop-icon {
     transition: none;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .desktop-icon {
+    position: static;
   }
 }
