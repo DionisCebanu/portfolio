@@ -1,34 +1,26 @@
 import { useTranslation } from 'react-i18next';
 
 import Desktop from './core/desktop/Desktop';
-import DesktopIcon from './core/desktop/DesktopIcon';
+import DesktopIcons from './core/desktop/DesktopIcons';
 
 import useTheme from './hooks/useTheme';
 import useLanguage from './hooks/useLanguage';
 
-import { getAppById } from './core/appRegistry';
-
 function App() {
   const { t } = useTranslation('common');
-  const { t: tDesktop } = useTranslation('desktop');
 
   const { theme, toggleTheme } = useTheme();
   const { language, toggleLanguage } = useLanguage();
 
-  const aboutApp = getAppById('about');
-
-  const handleOpenAbout = () => {
-    console.log('Opening About application');
+  const handleOpenApp = (appId) => {
+    console.log('Opening application:', appId);
   };
+
   return (
     <Desktop>
-      <div className="desktop__icons">
-          <DesktopIcon
-            icon={aboutApp.icon}
-            label={tDesktop(aboutApp.labelKey)}
-            onClick={handleOpenAbout}
-          />
-      </div>
+      <DesktopIcons onOpenApp={handleOpenApp} />
+
+      {/* Temporary theme and language controls */}
       <div
         style={{
           position: 'absolute',

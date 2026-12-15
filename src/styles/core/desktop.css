@@ -54,10 +54,16 @@
   top: var(--spacing-lg);
   left: var(--spacing-lg);
 
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(
+    2,
+    var(--desktop-icon-width)
+  );
 
-  gap: var(--spacing-md);
+  gap: var(--spacing-sm);
+
+  max-height: calc(100% - 2 * var(--spacing-lg));
+  overflow-y: auto;
 
   z-index: var(--z-desktop-icons);
 }
@@ -77,6 +83,16 @@
    .desktop__icons {
     top: 100px;
     left: var(--spacing-md);
+    right: var(--spacing-md);
+
+    grid-template-columns: repeat(
+      auto-fit,
+      var(--desktop-icon-width)
+    );
+
+    justify-content: center;
+
+    max-height: calc(100% - 180px);
   }
 
   .desktop__title {
