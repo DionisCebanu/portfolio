@@ -1,4 +1,17 @@
 {
   "name": "Bureau",
-  "tagline": "Technologie · Cybersécurité · Services bancaires"
+  "tagline": "Technologie · Cybersécurité · Services bancaires",
+
+  "icons": {
+    "about": "À propos",
+    "projects": "Projets",
+    "cybersecurity": "Cybersécurité",
+    "banking": "Services bancaires",
+    "certificates": "Certificats",
+    "webcraft": "WebCraft",
+    "aiSolutions": "Solutions IA",
+    "resume": "CV",
+    "contact": "Contact",
+    "settings": "Paramètres"
+  }
 }

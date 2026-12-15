@@ -1,4 +1,17 @@
 {
   "name": "Desktop",
-  "tagline": "Technology · Cybersecurity · Banking"
+  "tagline": "Technology · Cybersecurity · Banking",
+
+   "icons": {
+    "about": "About me",
+    "projects": "Projects",
+    "cybersecurity": "Cybersecurity",
+    "banking": "Banking",
+    "certificates": "Certificates",
+    "webcraft": "WebCraft",
+    "aiSolutions": "AI Solutions",
+    "resume": "Résumé",
+    "contact": "Contact",
+    "settings": "Settings"
+  }
 }

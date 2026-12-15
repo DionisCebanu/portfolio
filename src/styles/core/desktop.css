@@ -48,6 +48,20 @@
   z-index: var(--z-desktop);
 }
 
+.desktop__icons {
+  position: absolute;
+
+  top: var(--spacing-lg);
+  left: var(--spacing-lg);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  z-index: var(--z-desktop-icons);
+}
+
 /* Mobile devices */
 @media (max-width: 600px) {
   .desktop__branding {
@@ -58,6 +72,11 @@
     max-width: none;
 
     text-align: center;
+  }
+
+   .desktop__icons {
+    top: 100px;
+    left: var(--spacing-md);
   }
 
   .desktop__title {
