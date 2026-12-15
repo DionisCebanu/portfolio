@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "DionisOS",
+    "description": "Technology. Cybersecurity. Banking."
+  },
+
+  "welcome": {
+    "title": "Welcome to DionisOS",
+    "description": "Explore my professional portfolio."
+  },
+
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "french": "French"
+  },
+
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+
+  "actions": {
+    "open": "Open",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "continue": "Continue",
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore"
+  }
+}

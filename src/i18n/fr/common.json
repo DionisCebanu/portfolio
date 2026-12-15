@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "DionisOS",
+    "description": "Technologie. Cybersécurité. Services bancaires."
+  },
+
+  "welcome": {
+    "title": "Bienvenue dans DionisOS",
+    "description": "Découvrez mon portfolio professionnel."
+  },
+
+  "language": {
+    "label": "Langue",
+    "english": "Anglais",
+    "french": "Français"
+  },
+
+  "theme": {
+    "label": "Thème",
+    "light": "Clair",
+    "dark": "Sombre",
+    "switchToLight": "Passer au mode clair",
+    "switchToDark": "Passer au mode sombre"
+  },
+
+  "actions": {
+    "open": "Ouvrir",
+    "close": "Fermer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "continue": "Continuer",
+    "minimize": "Réduire",
+    "maximize": "Agrandir",
+    "restore": "Restaurer"
+  }
+}

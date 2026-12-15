@@ -1,28 +1,69 @@
+import { useTranslation } from 'react-i18next';
+
 import useTheme from './hooks/useTheme';
+import useLanguage from './hooks/useLanguage';
 
 function App() {
+  const { t } = useTranslation('common');
+
   const { theme, toggleTheme } = useTheme();
+
+  const { language, toggleLanguage } = useLanguage();
 
   return (
     <div style={{ padding: 'var(--spacing-lg)' }}>
-      <h1>DionisOS</h1>
+      <h1>{t('welcome.title')}</h1>
 
-      <p>Current theme: {theme}</p>
+      <p>{t('welcome.description')}</p>
 
-      <button
-        type="button"
-        onClick={toggleTheme}
+      <p>
+        {t('theme.label')}: {t(`theme.${theme}`)}
+      </p>
+
+      <p>
+        {t('language.label')}: {language.toUpperCase()}
+      </p>
+
+      <div
         style={{
-          marginTop: 'var(--spacing-md)',
-          padding: 'var(--spacing-sm) var(--spacing-md)',
-          backgroundColor: 'var(--color-accent)',
-          color: 'var(--color-accent-text)',
-          border: 'none',
-          borderRadius: 'var(--radius-md)'
+          display: 'flex',
+          flexWrap: 'wrap',
+          gap: 'var(--spacing-sm)',
+          marginTop: 'var(--spacing-md)'
         }}
       >
-        Switch to {theme === 'light' ? 'dark' : 'light'} mode
-      </button>
+        <button
+          type="button"
+          onClick={toggleTheme}
+          style={{
+            padding: 'var(--spacing-sm) var(--spacing-md)',
+            backgroundColor: 'var(--color-accent)',
+            color: 'var(--color-accent-text)',
+            border: 'none',
+            borderRadius: 'var(--radius-md)'
+          }}
+        >
+          {t(
+            theme === 'light'
+              ? 'theme.switchToDark'
+              : 'theme.switchToLight'
+          )}
+        </button>
+
+        <button
+          type="button"
+          onClick={toggleLanguage}
+          style={{
+            padding: 'var(--spacing-sm) var(--spacing-md)',
+            backgroundColor: 'var(--color-surface)',
+            color: 'var(--color-text-primary)',
+            border: '1px solid var(--color-border)',
+            borderRadius: 'var(--radius-md)'
+          }}
+        >
+          {language === 'en' ? 'FR' : 'EN'}
+        </button>
+      </div>
     </div>
   );
 }
