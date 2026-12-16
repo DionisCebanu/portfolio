@@ -13,5 +13,9 @@
     "resume": "Résumé",
     "contact": "Contact",
     "settings": "Settings"
+  },
+
+  "layout": {
+  "reset": "Reset desktop layout"
   }
 }

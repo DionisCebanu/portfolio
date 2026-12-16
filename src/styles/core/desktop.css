@@ -50,11 +50,36 @@
 
 .desktop__icons {
   position: absolute;
-  inset: 0;
+  inset: 0 0 80px;
 
   z-index: var(--z-desktop-icons);
 
   pointer-events: none;
+}
+
+.desktop__reset-layout {
+  position: absolute;
+
+  right: var(--spacing-md);
+  bottom: var(--spacing-md);
+
+  z-index: var(--z-desktop-icons);
+
+  padding: var(--spacing-sm) var(--spacing-md);
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font-size: var(--font-size-sm);
+
+  cursor: pointer;
+}
+
+.desktop__reset-layout:hover {
+  background-color: var(--color-surface-hover);
 }
 
 /* Mobile devices */
@@ -69,10 +94,16 @@
     text-align: center;
   }
 
-   .desktop__icons {
+  .desktop__title {
+    font-size: var(--font-size-2xl);
+  }
+}
+
+@media (max-width: 600px), (max-height: 620px) {
+  .desktop__icons {
     top: 100px;
     right: var(--spacing-md);
-    bottom: 80px;
+    bottom: 125px;
     left: var(--spacing-md);
 
     display: grid;
@@ -92,7 +123,7 @@
     pointer-events: auto;
   }
 
-  .desktop__title {
-    font-size: var(--font-size-2xl);
+  .desktop__reset-layout {
+    bottom: 72px;
   }
 }

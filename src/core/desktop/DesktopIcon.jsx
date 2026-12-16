@@ -5,11 +5,13 @@ export default function DesktopIcon({
   label,
   position,
   onPositionChange,
+  onDragEnd,
   onClick
 }) {
   const { isDragging, dragHandlers } = useDraggable({
     position,
     onPositionChange,
+    onDragEnd,
     onClick
   });
 

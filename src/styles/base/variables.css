@@ -41,6 +41,7 @@
   --window-header-height: 36px;
   --desktop-icon-size: 48px;
   --desktop-icon-width: 88px;
+  --desktop-icon-height: 98px;
 
   /* Layer management */
   --z-desktop: 0;

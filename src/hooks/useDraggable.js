@@ -5,6 +5,7 @@ const DRAG_THRESHOLD = 5;
 export default function useDraggable({
   position,
   onPositionChange,
+  onDragEnd,
   onClick
 }) {
   const dragRef = useRef(null);
@@ -42,6 +43,8 @@ export default function useDraggable({
       startY: position.y,
 
       container,
+
+      lastPosition: { ...position },
 
       hasMoved: false
     };
@@ -92,10 +95,14 @@ export default function useDraggable({
       Math.min(drag.startY + deltaY, maxY)
     );
 
-    onPositionChange({
+    const newPosition = {
       x: Math.round(newX),
       y: Math.round(newY)
-    });
+    };
+
+    drag.lastPosition = newPosition;
+
+    onPositionChange(newPosition);
   };
 
   const handlePointerEnd = (event) => {
@@ -112,10 +119,20 @@ export default function useDraggable({
 
     setIsDragging(false);
 
+    if (drag.hasMoved) {
+      if (event.type === 'pointerup') {
+        onDragEnd?.(drag.lastPosition);
+      } else {
+        onDragEnd?.(null);
+      }
+    }
+
     if (
       event.currentTarget.hasPointerCapture(event.pointerId)
     ) {
-      event.currentTarget.releasePointerCapture(event.pointerId);
+      event.currentTarget.releasePointerCapture(
+        event.pointerId
+      );
     }
   };
 

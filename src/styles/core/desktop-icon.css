@@ -9,7 +9,11 @@
   gap: var(--spacing-sm);
 
   width: var(--desktop-icon-width);
-  padding: var(--spacing-sm);
+  height: var(--desktop-icon-height);
+
+  padding: var(--spacing-xs) var(--spacing-sm);
+
+  gap: var(--spacing-xs);
 
   background-color: transparent;
   color: var(--color-text-primary);
@@ -60,6 +64,7 @@
 
 .desktop-icon__label {
   width: 100%;
+  min-height: 2.6em;
 
   font-size: var(--font-size-sm);
   font-weight: var(--font-weight-medium);
@@ -77,7 +82,7 @@
 }
 
 
-@media (max-width: 600px) {
+@media (max-width: 600px), (max-height: 620px) {
   .desktop-icon {
     position: static;
 

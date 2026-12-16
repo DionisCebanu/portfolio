@@ -13,5 +13,9 @@
     "resume": "CV",
     "contact": "Contact",
     "settings": "Paramètres"
+  },
+
+  "layout": {
+    "reset": "Réinitialiser le bureau"
   }
 }
