@@ -1,0 +1,107 @@
+.taskbar {
+  position: relative;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+
+  flex-shrink: 0;
+
+  width: 100%;
+  height: var(--taskbar-height);
+
+  padding: 0 var(--spacing-sm);
+  gap: var(--spacing-sm);
+
+  background-color: var(--color-taskbar);
+  color: var(--color-text-primary);
+
+  border-top: 1px solid var(--color-border);
+
+  z-index: var(--z-taskbar);
+}
+
+.taskbar__left,
+.taskbar__center,
+.taskbar__right {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-xs);
+
+  min-width: 0;
+}
+
+.taskbar__left {
+  justify-content: flex-start;
+}
+
+.taskbar__center {
+  justify-content: center;
+}
+
+.taskbar__right {
+  justify-content: flex-end;
+}
+
+.taskbar__branding {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+
+  user-select: none;
+}
+
+/* Taskbar button */
+
+.taskbar-button {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  min-width: var(--taskbar-button-size);
+  height: var(--taskbar-button-size);
+
+  padding: 0 var(--spacing-sm);
+
+  background-color: transparent;
+  color: var(--color-text-primary);
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+
+  cursor: pointer;
+  user-select: none;
+
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.taskbar-button:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-border);
+}
+
+.taskbar-button:active,
+.taskbar-button--active {
+  background-color: var(--color-surface-active);
+}
+
+.taskbar-button__icon {
+  width: var(--taskbar-icon-size);
+  height: var(--taskbar-icon-size);
+
+  flex-shrink: 0;
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .taskbar-button {
+    transition: none;
+  }
+}

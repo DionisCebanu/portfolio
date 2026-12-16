@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 
 import Desktop from './core/desktop/Desktop';
 import DesktopIcons from './core/desktop/DesktopIcons';
+import Taskbar from './core/taskbar/Taskbar';
 
 import useTheme from './hooks/useTheme';
 import useLanguage from './hooks/useLanguage';
@@ -16,8 +17,16 @@ function App() {
     console.log('Opening application:', appId);
   };
 
+  const handleStartClick = () => {
+    console.log('Start menu clicked');
+  };
+
   return (
-    <Desktop>
+    <Desktop
+      taskbar={
+        <Taskbar onStartClick={handleStartClick} />
+      }
+    >
       <DesktopIcons onOpenApp={handleOpenApp} />
 
       {/* Temporary theme and language controls */}

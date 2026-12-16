@@ -51,4 +51,9 @@
   --z-start-menu: 1100;
   --z-modal: 2000;
   --z-tooltip: 3000;
+
+  /* Taskbar dimensions */
+  --taskbar-button-size: 36px;
+  --taskbar-icon-size: 22px;
+  
 }

@@ -1,0 +1,9 @@
+{
+  "name": "Barre des tâches",
+  "start": "Démarrer",
+  "sections": {
+    "navigation": "Navigation",
+    "applications": "Applications",
+    "system": "Commandes système"
+  }
+}

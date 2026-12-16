@@ -1,6 +1,9 @@
 import { useTranslation } from 'react-i18next';
 
-export default function Desktop({ children }) {
+export default function Desktop({
+  children,
+  taskbar
+}) {
   const { t } = useTranslation('desktop');
 
   return (
@@ -10,7 +13,7 @@ export default function Desktop({ children }) {
     >
       <div className="desktop__branding">
         <h1 className="desktop__title">
-          DionisOS
+          Dionisus
         </h1>
 
         <p className="desktop__tagline">
@@ -21,6 +24,8 @@ export default function Desktop({ children }) {
       <div className="desktop__workspace">
         {children}
       </div>
+
+      {taskbar}
     </main>
   );
 }

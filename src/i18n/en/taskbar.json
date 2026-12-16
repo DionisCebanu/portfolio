@@ -1,0 +1,9 @@
+{
+  "name": "Taskbar",
+  "start": "Start",
+  "sections": {
+    "navigation": "Navigation",
+    "applications": "Applications",
+    "system": "System controls"
+  }
+}
