@@ -16,7 +16,16 @@ function getInitialPositions() {
 export default function DesktopIcons({ onOpenApp }) {
   const { t } = useTranslation('desktop');
 
-  const [positions] = useState(getInitialPositions);
+  const [positions, setPositions] = useState(
+    getInitialPositions
+  );
+
+  const handlePositionChange = (appId, newPosition) => {
+    setPositions(previousPositions => ({
+      ...previousPositions,
+      [appId]: newPosition
+    }));
+  };
 
   return (
     <div className="desktop__icons">
@@ -26,6 +35,9 @@ export default function DesktopIcons({ onOpenApp }) {
           icon={app.icon}
           label={t(app.labelKey)}
           position={positions[app.id]}
+          onPositionChange={(newPosition) =>
+            handlePositionChange(app.id, newPosition)
+          }
           onClick={() => onOpenApp(app.id)}
         />
       ))}

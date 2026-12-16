@@ -1,18 +1,29 @@
+import useDraggable from '../../hooks/useDraggable';
+
 export default function DesktopIcon({
   icon: Icon,
   label,
   position,
+  onPositionChange,
   onClick
 }) {
+  const { isDragging, dragHandlers } = useDraggable({
+    position,
+    onPositionChange,
+    onClick
+  });
+
   return (
     <button
       type="button"
-      className="desktop-icon"
+      className={`desktop-icon ${
+        isDragging ? 'desktop-icon--dragging' : ''
+      }`}
       style={{
         left: position.x,
         top: position.y
       }}
-      onClick={onClick}
+      {...dragHandlers}
     >
       <Icon
         className="desktop-icon__image"
