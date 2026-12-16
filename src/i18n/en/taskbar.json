@@ -5,5 +5,13 @@
     "navigation": "Navigation",
     "applications": "Applications",
     "system": "System controls"
+  },
+
+   "controls": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "switchToEnglish": "Switch to English",
+    "switchToFrench": "Switch to French",
+    "resetLayout": "Reset desktop layout"
   }
 }

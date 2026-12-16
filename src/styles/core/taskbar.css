@@ -44,11 +44,60 @@
   justify-content: flex-end;
 }
 
-.taskbar__branding {
-  font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
+/* System controls */
 
+.taskbar__system-controls {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-xs);
+}
+
+.taskbar__language {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+}
+
+.taskbar__separator {
+  width: 1px;
+  height: 24px;
+
+  margin: 0 var(--spacing-xs);
+
+  background-color: var(--color-border);
+
+  flex-shrink: 0;
+}
+
+/* Clock */
+
+.taskbar-clock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 var(--spacing-sm);
+
+  line-height: 1.3;
+
+  white-space: nowrap;
   user-select: none;
+
+  font-variant-numeric: tabular-nums;
+}
+
+.taskbar-clock__time {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+
+  color: var(--color-text-primary);
+}
+
+.taskbar-clock__date {
+  font-size: var(--font-size-xs);
+
+  color: var(--color-text-secondary);
 }
 
 /* Taskbar button */
@@ -103,5 +152,32 @@
 @media (prefers-reduced-motion: reduce) {
   .taskbar-button {
     transition: none;
+  }
+}
+
+
+@media (max-width: 600px) {
+  .taskbar {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+
+    gap: var(--spacing-xs);
+  }
+
+  .taskbar__system-controls {
+    gap: 2px;
+  }
+
+  .taskbar-button {
+    min-width: 32px;
+
+    padding: 0 var(--spacing-xs);
+  }
+
+  .taskbar__separator {
+    display: none;
+  }
+
+  .taskbar-clock {
+    padding: 0 var(--spacing-xs);
   }
 }

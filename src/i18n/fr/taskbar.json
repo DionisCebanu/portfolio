@@ -5,5 +5,13 @@
     "navigation": "Navigation",
     "applications": "Applications",
     "system": "Commandes système"
+  },
+
+  "controls": {
+    "switchToLight": "Passer au mode clair",
+    "switchToDark": "Passer au mode sombre",
+    "switchToEnglish": "Passer à l’anglais",
+    "switchToFrench": "Passer au français",
+    "resetLayout": "Réinitialiser le bureau"
   }
 }

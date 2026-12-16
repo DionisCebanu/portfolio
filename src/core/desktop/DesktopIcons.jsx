@@ -2,7 +2,9 @@ import {
   useState,
   useEffect,
   useLayoutEffect,
-  useRef
+  useRef,
+  useImperativeHandle,
+  forwardRef
 } from 'react';
 
 import { useTranslation } from 'react-i18next';
@@ -41,7 +43,10 @@ function getDesktopGeometry(container) {
   };
 }
 
-export default function DesktopIcons({ onOpenApp }) {
+const DesktopIcons = forwardRef(function DesktopIcons(
+  { onOpenApp },
+  ref
+) {
   const { t } = useTranslation('desktop');
 
   const containerRef = useRef(null);
@@ -149,6 +154,7 @@ export default function DesktopIcons({ onOpenApp }) {
   };
 
   const handleResetLayout = () => {
+    
     const defaultPositions = getDefaultPositions();
 
     const geometry = getDesktopGeometry(
@@ -166,40 +172,36 @@ export default function DesktopIcons({ onOpenApp }) {
     }
   };
 
-  return (
-    <>
-      <div
-        className="desktop__icons"
-        ref={containerRef}
-      >
-        {APP_REGISTRY.map(app => (
-          <DesktopIcon
-            key={app.id}
-            icon={app.icon}
-            label={t(app.labelKey)}
-            position={
-              dragPreview?.appId === app.id
-                ? dragPreview.position
-                : positions[app.id]
-            }
-            onPositionChange={newPosition =>
-              handlePositionChange(app.id, newPosition)
-            }
-            onDragEnd={requestedPosition =>
-              handleDragEnd(app.id, requestedPosition)
-            }
-            onClick={() => onOpenApp(app.id)}
-          />
-        ))}
-      </div>
+  useImperativeHandle(ref, () => ({
+      resetLayout: handleResetLayout
+  }));
 
-      <button
-        type="button"
-        className="desktop__reset-layout"
-        onClick={handleResetLayout}
-      >
-        {t('layout.reset')}
-      </button>
-    </>
+  return (
+  <div
+    className="desktop__icons"
+    ref={containerRef}
+  >
+    {APP_REGISTRY.map(app => (
+      <DesktopIcon
+        key={app.id}
+        icon={app.icon}
+        label={t(app.labelKey)}
+        position={
+          dragPreview?.appId === app.id
+            ? dragPreview.position
+            : positions[app.id]
+        }
+        onPositionChange={newPosition =>
+          handlePositionChange(app.id, newPosition)
+        }
+        onDragEnd={requestedPosition =>
+          handleDragEnd(app.id, requestedPosition)
+        }
+        onClick={() => onOpenApp(app.id)}
+      />
+    ))}
+  </div>
   );
-}
+});
+
+export default DesktopIcons;

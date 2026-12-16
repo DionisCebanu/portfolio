@@ -2,8 +2,12 @@ import { LayoutGrid } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import TaskbarButton from './TaskbarButton';
+import TaskbarSystemControls from './TaskbarSystemControls';
 
-export default function Taskbar({ onStartClick }) {
+export default function Taskbar({
+  onStartClick,
+  onResetLayout
+}) {
   const { t } = useTranslation('taskbar');
 
   return (
@@ -24,11 +28,9 @@ export default function Taskbar({ onStartClick }) {
       </div>
 
       <div className="taskbar__right">
-        {/* Future system controls */}
-
-        <span className="taskbar__branding">
-          Dionisus
-        </span>
+        <TaskbarSystemControls
+          onResetLayout={onResetLayout}
+        />
       </div>
     </footer>
   );
