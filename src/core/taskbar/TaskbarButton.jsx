@@ -3,10 +3,12 @@ export default function TaskbarButton({
   label,
   onClick,
   active = false,
-  children
+  children,
+  ...buttonProps
 }) {
   return (
     <button
+      {...buttonProps}
       type="button"
       className={`taskbar-button ${
         active ? 'taskbar-button--active' : ''

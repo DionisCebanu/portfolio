@@ -1,24 +1,37 @@
-import { useRef } from 'react';
+import {
+  useState,
+  useRef,
+  useCallback
+} from 'react';
 
 import Desktop from './core/desktop/Desktop';
 import DesktopIcons from './core/desktop/DesktopIcons';
 import Taskbar from './core/taskbar/Taskbar';
+import StartMenu from './core/start-menu/StartMenu';
 
 function App() {
   const desktopIconsRef = useRef(null);
+
+  const [isStartMenuOpen, setIsStartMenuOpen] =
+    useState(false);
 
   const handleOpenApp = (appId) => {
     console.log('Opening application:', appId);
   };
 
   const handleStartClick = () => {
-    console.log('Start menu clicked');
+    setIsStartMenuOpen(previous => !previous);
   };
 
-  const handleResetLayout = () => {
-    console.log('[RESET] Taskbar button clicked');
-    console.log('[RESET] Desktop reference:', desktopIconsRef.current);
+  const handleCloseStartMenu = useCallback(() => {
+    setIsStartMenuOpen(false);
 
+    document
+      .getElementById('dionisus-start-button')
+      ?.focus();
+  }, []);
+
+  const handleResetLayout = () => {
     desktopIconsRef.current?.resetLayout();
   };
 
@@ -28,6 +41,7 @@ function App() {
         <Taskbar
           onStartClick={handleStartClick}
           onResetLayout={handleResetLayout}
+          isStartMenuOpen={isStartMenuOpen}
         />
       }
     >
@@ -35,6 +49,13 @@ function App() {
         ref={desktopIconsRef}
         onOpenApp={handleOpenApp}
       />
+
+      {isStartMenuOpen && (
+        <StartMenu
+          onOpenApp={handleOpenApp}
+          onClose={handleCloseStartMenu}
+        />
+      )}
     </Desktop>
   );
 }

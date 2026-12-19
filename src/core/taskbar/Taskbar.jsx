@@ -6,7 +6,8 @@ import TaskbarSystemControls from './TaskbarSystemControls';
 
 export default function Taskbar({
   onStartClick,
-  onResetLayout
+  onResetLayout,
+  isStartMenuOpen = false
 }) {
   const { t } = useTranslation('taskbar');
 
@@ -17,8 +18,16 @@ export default function Taskbar({
     >
       <div className="taskbar__left">
         <TaskbarButton
+          id="dionisus-start-button"
           icon={LayoutGrid}
           label={t('start')}
+          active={isStartMenuOpen}
+          aria-expanded={isStartMenuOpen}
+          aria-controls={
+            isStartMenuOpen
+              ? 'dionisus-start-menu'
+              : undefined
+          }
           onClick={onStartClick}
         />
       </div>

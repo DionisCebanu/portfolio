@@ -56,4 +56,11 @@
   --taskbar-button-size: 36px;
   --taskbar-icon-size: 22px;
   
+  /* Start Menu dimensions */
+
+  --start-menu-width: 380px;
+  --start-menu-max-height: 560px;
+
+  --start-menu-app-icon-size: 32px;
+  --start-menu-app-min-height: 80px;
 }
