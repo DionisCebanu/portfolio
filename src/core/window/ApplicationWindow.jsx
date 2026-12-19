@@ -13,7 +13,8 @@ function ApplicationWindow({
   children,
   onMinimize,
   onMaximize,
-  onClose
+  onClose,
+  style
 }) {
   const { t } = useTranslation('common');
   const titleId = useId();
@@ -22,6 +23,7 @@ function ApplicationWindow({
     <section
       className="application-window"
       aria-labelledby={titleId}
+      style={style}
     >
       <header className="application-window__header">
 

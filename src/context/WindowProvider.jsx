@@ -31,13 +31,22 @@ function WindowProvider({ children }) {
     });
   }, []);
 
+  const closeWindow = useCallback((appId) => {
+    setWindows((previousWindows) =>
+        previousWindows.filter(
+        (window) => window.id !== appId
+        )
+    );
+    }, []);
+
   return (
     <WindowContext.Provider
       value={{
         windows,
         openWindow,
+        closeWindow
       }}
-    >
+    >     
       {children}
     </WindowContext.Provider>
   );

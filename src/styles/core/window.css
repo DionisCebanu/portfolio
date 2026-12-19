@@ -133,3 +133,12 @@
 
   overflow: auto;
 }
+
+/* Temporary cascading window positioning */
+
+@media (min-width: 900px) and (min-height: 650px) {
+  .application-window {
+    top: calc(50% + var(--window-offset, 0px));
+    left: calc(50% + var(--window-offset, 0px));
+  }
+}
