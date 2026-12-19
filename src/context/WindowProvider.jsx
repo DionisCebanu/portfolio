@@ -3,8 +3,17 @@ import { useState, useCallback } from 'react';
 import WindowContext from './WindowContext';
 import { getAppById } from '../core/appRegistry';
 
+import {
+  bringWindowToFront,
+  removeWindow
+} from '../core/window/windowUtils';
+
 function WindowProvider({ children }) {
   const [windows, setWindows] = useState([]);
+
+  const activeWindowId = windows.find(
+    (window) => window.layer === windows.length - 1
+  )?.id ?? null;
 
   const openWindow = useCallback((appId) => {
     const application = getAppById(appId);
@@ -20,33 +29,43 @@ function WindowProvider({ children }) {
       );
 
       if (alreadyOpen) {
-        return previousWindows;
+        return bringWindowToFront(
+          previousWindows,
+          appId
+        );
       }
 
       const newWindow = {
         id: appId,
+        layer: previousWindows.length,
       };
 
       return [...previousWindows, newWindow];
     });
   }, []);
 
+  const focusWindow = useCallback((appId) => {
+    setWindows((previousWindows) =>
+      bringWindowToFront(previousWindows, appId)
+    );
+  }, []);
+
   const closeWindow = useCallback((appId) => {
     setWindows((previousWindows) =>
-        previousWindows.filter(
-        (window) => window.id !== appId
-        )
+      removeWindow(previousWindows, appId)
     );
-    }, []);
+  }, []);
 
   return (
     <WindowContext.Provider
       value={{
         windows,
+        activeWindowId,
         openWindow,
-        closeWindow
+        focusWindow,
+        closeWindow,
       }}
-    >     
+    >
       {children}
     </WindowContext.Provider>
   );

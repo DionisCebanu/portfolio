@@ -14,6 +14,8 @@ function ApplicationWindow({
   onMinimize,
   onMaximize,
   onClose,
+  onActivate,
+  isActive = false,
   style
 }) {
   const { t } = useTranslation('common');
@@ -21,9 +23,13 @@ function ApplicationWindow({
 
   return (
     <section
-      className="application-window"
-      aria-labelledby={titleId}
-      style={style}
+        className={`application-window ${
+            isActive ? 'application-window--active' : ''
+        }`}
+        aria-labelledby={titleId}
+        style={style}
+        onPointerDownCapture={onActivate}
+        onFocusCapture={onActivate}
     >
       <header className="application-window__header">
 
