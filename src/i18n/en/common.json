@@ -33,5 +33,12 @@
     "minimize": "Minimize",
     "maximize": "Maximize",
     "restore": "Restore"
+  },
+
+  "window": {
+    "minimize": "Minimize",
+    "maximize": "Maximize",
+    "restore": "Restore",
+    "close": "Close"
   }
 }

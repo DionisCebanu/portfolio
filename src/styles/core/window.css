@@ -1,0 +1,135 @@
+/* Application window */
+
+.application-window {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 640px;
+  height: 420px;
+
+  max-width: calc(100% - 2 * var(--spacing-md));
+  max-height: calc(
+    100% - var(--taskbar-height) - 2 * var(--spacing-md)
+  );
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+
+  overflow: hidden;
+
+  z-index: var(--z-window-base);
+}
+
+/* Window header */
+
+.application-window__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-shrink: 0;
+
+  height: var(--window-header-height);
+
+  padding-left: var(--spacing-sm);
+
+  border-bottom: 1px solid var(--color-border);
+
+  user-select: none;
+}
+
+/* Application identity */
+
+.application-window__identity {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-sm);
+
+  min-width: 0;
+}
+
+.application-window__identity > svg {
+  flex-shrink: 0;
+}
+
+.application-window__title {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 500;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Window controls */
+
+.application-window__controls {
+  display: flex;
+  align-items: center;
+
+  flex-shrink: 0;
+
+  height: 100%;
+}
+
+.application-window__control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 100%;
+
+  border: none;
+  background-color: transparent;
+
+  color: var(--color-text-primary);
+
+  cursor: pointer;
+}
+
+.application-window__control:not(:disabled):hover {
+  background-color: var(--color-border);
+}
+
+.application-window__control--close:not(:disabled):hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.application-window__control:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.application-window__control:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+/* Window content */
+
+.application-window__content {
+  flex: 1;
+
+  min-width: 0;
+  min-height: 0;
+
+  padding: var(--spacing-md);
+
+  overflow: auto;
+}
