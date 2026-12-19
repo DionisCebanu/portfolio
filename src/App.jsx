@@ -1,7 +1,8 @@
 import {
   useState,
   useRef,
-  useCallback
+  useCallback,
+  useEffect
 } from 'react';
 
 import Desktop from './core/desktop/Desktop';
@@ -9,14 +10,18 @@ import DesktopIcons from './core/desktop/DesktopIcons';
 import Taskbar from './core/taskbar/Taskbar';
 import StartMenu from './core/start-menu/StartMenu';
 
+import useWindows from './hooks/useWindows';
+
 function App() {
   const desktopIconsRef = useRef(null);
+
+  const { openWindow, windows } = useWindows();
 
   const [isStartMenuOpen, setIsStartMenuOpen] =
     useState(false);
 
   const handleOpenApp = (appId) => {
-    console.log('Opening application:', appId);
+    openWindow(appId);
   };
 
   const handleStartClick = () => {
@@ -34,6 +39,10 @@ function App() {
   const handleResetLayout = () => {
     desktopIconsRef.current?.resetLayout();
   };
+
+  useEffect(() => { 
+    console.log('[WINDOWS]:', windows);
+  }, [windows]);
 
   return (
     <Desktop
