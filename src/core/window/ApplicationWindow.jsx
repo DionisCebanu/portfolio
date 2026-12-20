@@ -1,5 +1,6 @@
-import { useId } from 'react';
+import { useId, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import useWindowDrag from '../../hooks/useWindowDrag';
 
 import {
   Minus,
@@ -8,6 +9,7 @@ import {
 } from 'lucide-react';
 
 function ApplicationWindow({
+  windowId,
   title,
   icon: Icon,
   children,
@@ -15,14 +17,23 @@ function ApplicationWindow({
   onMaximize,
   onClose,
   onActivate,
+  onMove,
   isActive = false,
   style
 }) {
   const { t } = useTranslation('common');
   const titleId = useId();
+  const windowRef = useRef(null);
+
+  const dragHandlers = useWindowDrag({
+    windowRef,
+    windowId,
+    onMove
+  });
 
   return (
     <section
+        ref={windowRef}
         className={`application-window ${
             isActive ? 'application-window--active' : ''
         }`}
@@ -31,8 +42,9 @@ function ApplicationWindow({
         onPointerDownCapture={onActivate}
         onFocusCapture={onActivate}
     >
-      <header className="application-window__header">
-
+      <header className="application-window__header"
+            {...dragHandlers}
+      >
         <div className="application-window__identity">
           {Icon && (
             <Icon

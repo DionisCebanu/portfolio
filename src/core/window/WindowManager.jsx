@@ -13,11 +13,13 @@ function WindowManager() {
     activeWindowId,
     focusWindow,
     closeWindow,
+    moveWindow,
   } = useWindows();
 
   return (
-    <>
-      {windows.map((window, index) => {
+    <div className="window-layer">
+
+      {windows.map((window) => {
         const application = getAppById(window.id);
 
         if (!application) {
@@ -27,23 +29,25 @@ function WindowManager() {
         return (
           <ApplicationWindow
             key={window.id}
+            windowId={window.id}
             title={t(application.labelKey)}
             icon={application.icon}
             isActive={activeWindowId === window.id}
             onActivate={() => focusWindow(window.id)}
             onClose={() => closeWindow(window.id)}
+            onMove={moveWindow}
             style={{
+              left: window.position.x,
+              top: window.position.y,
               '--window-layer': window.layer,
-              '--window-offset': `${
-                Math.min(index, 4) * 16
-              }px`
             }}
           >
             <h2>{t(application.labelKey)}</h2>
           </ApplicationWindow>
         );
       })}
-    </>
+
+    </div>
   );
 }
 

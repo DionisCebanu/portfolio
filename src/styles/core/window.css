@@ -3,17 +3,13 @@
 .application-window {
   position: absolute;
 
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-
   width: 640px;
   height: 420px;
 
-  max-width: calc(100% - 2 * var(--spacing-md));
-  max-height: calc(
-    100% - var(--taskbar-height) - 2 * var(--spacing-md)
-  );
+  max-width: 100%;
+  max-height: 100%;
+
+  pointer-events: auto;
 
   display: flex;
   flex-direction: column;
@@ -28,9 +24,22 @@
 
   overflow: hidden;
 
-  z-index: calc(
-     var(--z-window-base) + var(--window-layer, 0)
-);
+  z-index: var(--window-layer, 0);
+}
+
+/* Window management layer */
+
+.window-layer {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+  bottom: var(--taskbar-height);
+  left: 0;
+
+  z-index: var(--z-window-base);
+
+  pointer-events: none;
 }
 
 /* Window header */
@@ -49,6 +58,13 @@
   border-bottom: 1px solid var(--color-border);
 
   user-select: none;
+
+  cursor: grab;
+  touch-action: none;
+}
+
+.application-window__header:active {
+  cursor: grabbing;
 }
 
 /* Application identity */
@@ -147,13 +163,4 @@
   padding: var(--spacing-md);
 
   overflow: auto;
-}
-
-/* Temporary cascading window positioning */
-
-@media (min-width: 900px) and (min-height: 650px) {
-  .application-window {
-    top: calc(50% + var(--window-offset, 0px));
-    left: calc(50% + var(--window-offset, 0px));
-  }
 }

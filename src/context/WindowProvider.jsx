@@ -35,10 +35,19 @@ function WindowProvider({ children }) {
         );
       }
 
-      const newWindow = {
+    const offset = Math.min(
+        previousWindows.length,
+        4
+    ) * 24;
+
+    const newWindow = {
         id: appId,
         layer: previousWindows.length,
-      };
+        position: {
+            x: 32 + offset,
+            y: 32 + offset,
+        },
+    };
 
       return [...previousWindows, newWindow];
     });
@@ -49,6 +58,38 @@ function WindowProvider({ children }) {
       bringWindowToFront(previousWindows, appId)
     );
   }, []);
+
+  const moveWindow = useCallback((appId, position) => {
+  if (
+    !Number.isFinite(position?.x) ||
+    !Number.isFinite(position?.y)
+  ) {
+    return;
+  }
+
+  setWindows((previousWindows) =>
+        previousWindows.map((window) => {
+        if (window.id !== appId) {
+            return window;
+        }
+
+        if (
+            window.position.x === position.x &&
+            window.position.y === position.y
+        ) {
+            return window;
+        }
+
+        return {
+            ...window,
+            position: {
+            x: position.x,
+            y: position.y,
+            },
+        };
+        })
+    );
+    }, []);
 
   const closeWindow = useCallback((appId) => {
     setWindows((previousWindows) =>
@@ -64,6 +105,7 @@ function WindowProvider({ children }) {
         openWindow,
         focusWindow,
         closeWindow,
+        moveWindow,
       }}
     >
       {children}

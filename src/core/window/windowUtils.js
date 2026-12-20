@@ -54,3 +54,25 @@ export function removeWindow(windows, appId) {
       return window;
     });
 }
+
+/* function that validates window coordinates */
+export function clampWindowPosition(
+  position,
+  containerSize,
+  windowSize
+) {
+  const maxX = Math.max(
+    0,
+    containerSize.width - windowSize.width
+  );
+
+  const maxY = Math.max(
+    0,
+    containerSize.height - windowSize.height
+  );
+
+  return {
+    x: Math.max(0, Math.min(position.x, maxX)),
+    y: Math.max(0, Math.min(position.y, maxY)),
+  };
+}
