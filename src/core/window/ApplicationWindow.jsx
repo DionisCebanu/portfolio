@@ -5,7 +5,8 @@ import useWindowDrag from '../../hooks/useWindowDrag';
 import {
   Minus,
   Square,
-  X
+  X,
+  Copy
 } from 'lucide-react';
 
 function ApplicationWindow({
@@ -19,6 +20,8 @@ function ApplicationWindow({
   onActivate,
   onMove,
   isActive = false,
+  isMinimized = false,
+  isMaximized = false,
   style
 }) {
   const { t } = useTranslation('common');
@@ -28,7 +31,8 @@ function ApplicationWindow({
   const dragHandlers = useWindowDrag({
     windowRef,
     windowId,
-    onMove
+    onMove,
+    enabled: !isMinimized && !isMaximized
   });
 
   return (
@@ -36,8 +40,11 @@ function ApplicationWindow({
         ref={windowRef}
         className={`application-window ${
             isActive ? 'application-window--active' : ''
+        } ${
+            isMaximized ? 'application-window--maximized' : ''
         }`}
         aria-labelledby={titleId}
+        hidden={isMinimized}
         style={style}
         onPointerDownCapture={onActivate}
         onFocusCapture={onActivate}
@@ -75,15 +82,27 @@ function ApplicationWindow({
           </button>
 
           <button
-            type="button"
-            className="application-window__control"
-            title={t('window.maximize')}
-            aria-label={t('window.maximize')}
-            onClick={onMaximize}
-            disabled={!onMaximize}
-          >
-            <Square size={14} />
-          </button>
+                type="button"
+                className="application-window__control"
+                title={t(
+                    isMaximized
+                    ? 'window.restore'
+                    : 'window.maximize'
+                )}
+                aria-label={t(
+                    isMaximized
+                    ? 'window.restore'
+                    : 'window.maximize'
+                )}
+                onClick={onMaximize}
+                disabled={!onMaximize}
+                >
+                {isMaximized ? (
+                    <Copy size={14} />
+                ) : (
+                    <Square size={14} />
+                )}
+            </button>
 
           <button
             type="button"

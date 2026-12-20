@@ -7,7 +7,8 @@ import {
 function useWindowDrag({
   windowRef,
   windowId,
-  onMove
+  onMove,
+  enabled = true
 }) {
   const dragRef = useRef(null);
 
@@ -32,6 +33,10 @@ function useWindowDrag({
   };
 
   const handlePointerDown = (event) => {
+    if (!enabled) {
+        return;
+    }
+
     if (
       event.button !== 0 ||
       !event.isPrimary ||
@@ -60,6 +65,9 @@ function useWindowDrag({
   };
 
   const handlePointerMove = (event) => {
+    if (!enabled) {
+        return;
+    }
     const drag = dragRef.current;
     const element = windowRef.current;
 
@@ -99,6 +107,10 @@ function useWindowDrag({
   };
 
   useLayoutEffect(() => {
+    if (!enabled) {
+        dragRef.current = null;
+        return;
+    }
     const element = windowRef.current;
     const container = element?.offsetParent;
 
@@ -144,7 +156,7 @@ function useWindowDrag({
     return () => {
       observer.disconnect();
     };
-  }, [windowRef, windowId, onMove]);
+  }, [windowRef, windowId, onMove, enabled]);
 
   return {
     onPointerDown: handlePointerDown,

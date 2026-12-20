@@ -76,3 +76,30 @@ export function clampWindowPosition(
     y: Math.max(0, Math.min(position.y, maxY)),
   };
 }
+
+
+export function activateWindow(windows, appId) {
+  const targetWindow = windows.find(
+    (window) => window.id === appId
+  );
+
+  if (!targetWindow) {
+    return windows;
+  }
+
+  const updatedWindows = targetWindow.isMinimized
+    ? windows.map((window) =>
+        window.id === appId
+          ? {
+              ...window,
+              isMinimized: false,
+            }
+          : window
+      )
+    : windows;
+
+  return bringWindowToFront(
+    updatedWindows,
+    appId
+  );
+}

@@ -14,11 +14,12 @@ function WindowManager() {
     focusWindow,
     closeWindow,
     moveWindow,
+    minimizeWindow,
+    toggleMaximizeWindow,
   } = useWindows();
 
   return (
     <div className="window-layer">
-
       {windows.map((window) => {
         const application = getAppById(window.id);
 
@@ -32,13 +33,36 @@ function WindowManager() {
             windowId={window.id}
             title={t(application.labelKey)}
             icon={application.icon}
-            isActive={activeWindowId === window.id}
-            onActivate={() => focusWindow(window.id)}
-            onClose={() => closeWindow(window.id)}
+
+            isActive={
+              activeWindowId === window.id
+            }
+            isMinimized={window.isMinimized}
+            isMaximized={window.isMaximized}
+
+            onActivate={() =>
+              focusWindow(window.id)
+            }
+            onClose={() =>
+              closeWindow(window.id)
+            }
+            onMinimize={() =>
+              minimizeWindow(window.id)
+            }
+            onMaximize={() =>
+              toggleMaximizeWindow(window.id)
+            }
             onMove={moveWindow}
+
             style={{
-              left: window.position.x,
-              top: window.position.y,
+              left: window.isMaximized
+                ? 0
+                : window.position.x,
+
+              top: window.isMaximized
+                ? 0
+                : window.position.y,
+
               '--window-layer': window.layer,
             }}
           >
@@ -46,7 +70,6 @@ function WindowManager() {
           </ApplicationWindow>
         );
       })}
-
     </div>
   );
 }
