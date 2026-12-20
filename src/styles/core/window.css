@@ -3,11 +3,11 @@
 .application-window {
   position: absolute;
 
-  width: 640px;
-  height: 420px;
-
   max-width: 100%;
   max-height: 100%;
+
+  min-width: min(320px, 100%);
+  min-height: min(180px, 100%);
 
   pointer-events: auto;
 
@@ -197,4 +197,95 @@
 .application-window--maximized
 .application-window__header:active {
   cursor: default;
+}
+
+/* Window resize handles */
+
+.application-window__resize-handle {
+  position: absolute;
+
+  z-index: 1;
+
+  touch-action: none;
+  user-select: none;
+}
+
+/* Horizontal edges */
+
+.application-window__resize-handle--n,
+.application-window__resize-handle--s {
+  left: 12px;
+  right: 12px;
+
+  height: 6px;
+
+  cursor: ns-resize;
+}
+
+.application-window__resize-handle--n {
+  top: 0;
+}
+
+.application-window__resize-handle--s {
+  bottom: 0;
+}
+
+/* Vertical edges */
+
+.application-window__resize-handle--e,
+.application-window__resize-handle--w {
+  top: 12px;
+  bottom: 12px;
+
+  width: 6px;
+
+  cursor: ew-resize;
+}
+
+.application-window__resize-handle--e {
+  right: 0;
+}
+
+.application-window__resize-handle--w {
+  left: 0;
+}
+
+/* Window corners */
+
+.application-window__resize-handle--ne,
+.application-window__resize-handle--nw,
+.application-window__resize-handle--se,
+.application-window__resize-handle--sw {
+  width: 12px;
+  height: 12px;
+
+  z-index: 2;
+}
+
+.application-window__resize-handle--ne {
+  top: 0;
+  right: 0;
+
+  cursor: nesw-resize;
+}
+
+.application-window__resize-handle--nw {
+  top: 0;
+  left: 0;
+
+  cursor: nwse-resize;
+}
+
+.application-window__resize-handle--se {
+  bottom: 0;
+  right: 0;
+
+  cursor: nwse-resize;
+}
+
+.application-window__resize-handle--sw {
+  bottom: 0;
+  left: 0;
+
+  cursor: nesw-resize;
 }

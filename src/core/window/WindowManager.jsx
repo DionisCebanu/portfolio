@@ -14,6 +14,7 @@ function WindowManager() {
     focusWindow,
     closeWindow,
     moveWindow,
+    resizeWindow,
     minimizeWindow,
     toggleMaximizeWindow,
   } = useWindows();
@@ -53,17 +54,26 @@ function WindowManager() {
               toggleMaximizeWindow(window.id)
             }
             onMove={moveWindow}
+            onResize={resizeWindow}
 
             style={{
-              left: window.isMaximized
-                ? 0
-                : window.position.x,
+                left: window.isMaximized
+                    ? 0
+                    : window.position.x,
 
-              top: window.isMaximized
-                ? 0
-                : window.position.y,
+                top: window.isMaximized
+                    ? 0
+                    : window.position.y,
 
-              '--window-layer': window.layer,
+                width: window.isMaximized
+                    ? '100%'
+                    : window.size.width,
+
+                height: window.isMaximized
+                    ? '100%'
+                    : window.size.height,
+
+                '--window-layer': window.layer,
             }}
           >
             <h2>{t(application.labelKey)}</h2>

@@ -52,10 +52,17 @@ function WindowProvider({ children }) {
     const newWindow = {
         id: appId,
         layer: previousWindows.length,
+
         position: {
             x: 32 + offset,
             y: 32 + offset,
         },
+
+        size: {
+            width: 640,
+            height: 420,
+        },
+
         isMinimized: false,
         isMaximized: false,
     };
@@ -77,6 +84,8 @@ function WindowProvider({ children }) {
     ) {
         return;
     }
+
+   
 
     setWindows((previousWindows) =>
             previousWindows.map((window) => {
@@ -104,6 +113,62 @@ function WindowProvider({ children }) {
             };
             })
         );
+    }, []);
+
+    const resizeWindow = useCallback((appId, bounds) => {
+        if (
+            !Number.isFinite(bounds?.x) ||
+            !Number.isFinite(bounds?.y) ||
+            !Number.isFinite(bounds?.width) ||
+            !Number.isFinite(bounds?.height) ||
+            bounds.width <= 0 ||
+            bounds.height <= 0
+        ) {
+            return;
+        }
+
+        setWindows((previousWindows) => {
+            const targetWindow = previousWindows.find(
+            (window) => window.id === appId
+        );
+
+        if (
+            !targetWindow ||
+            targetWindow.isMinimized ||
+            targetWindow.isMaximized
+        ) {
+            return previousWindows;
+        }
+
+        if (
+            targetWindow.position.x === bounds.x &&
+            targetWindow.position.y === bounds.y &&
+            targetWindow.size.width === bounds.width &&
+            targetWindow.size.height === bounds.height
+        ) {
+            return previousWindows;
+        }
+
+        return previousWindows.map((window) => {
+            if (window.id !== appId) {
+                return window;
+            }
+
+            return {
+                ...window,
+
+                position: {
+                x: bounds.x,
+                y: bounds.y,
+                },
+
+                size: {
+                width: bounds.width,
+                height: bounds.height,
+                },
+            };
+            });
+        });
     }, []);
 
   const closeWindow = useCallback((appId) => {
@@ -166,6 +231,7 @@ return (
         focusWindow,
         closeWindow,
         moveWindow,
+        resizeWindow,
         minimizeWindow,
         toggleMaximizeWindow
       }}

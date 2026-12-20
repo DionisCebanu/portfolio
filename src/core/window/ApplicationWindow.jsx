@@ -1,6 +1,7 @@
 import { useId, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import useWindowDrag from '../../hooks/useWindowDrag';
+import useWindowResize from '../../hooks/useWindowResize';
 
 import {
   Minus,
@@ -8,6 +9,17 @@ import {
   X,
   Copy
 } from 'lucide-react';
+
+const RESIZE_DIRECTIONS = [
+  'n',
+  's',
+  'e',
+  'w',
+  'ne',
+  'nw',
+  'se',
+  'sw',
+];
 
 function ApplicationWindow({
   windowId,
@@ -19,6 +31,7 @@ function ApplicationWindow({
   onClose,
   onActivate,
   onMove,
+  onResize,
   isActive = false,
   isMinimized = false,
   isMaximized = false,
@@ -34,6 +47,17 @@ function ApplicationWindow({
     onMove,
     enabled: !isMinimized && !isMaximized
   });
+
+const resizeHandlers = useWindowResize({
+    windowRef,
+    windowId,
+    onResize,
+
+    enabled:
+        !isMaximized &&
+        !isMinimized &&
+        Boolean(onResize),
+});
 
   return (
     <section
@@ -121,6 +145,18 @@ function ApplicationWindow({
       <div className="application-window__content">
         {children}
       </div>
+        {!isMaximized &&
+            !isMinimized &&
+            onResize &&
+            RESIZE_DIRECTIONS.map((direction) => (
+                <div
+                key={direction}
+                className={`application-window__resize-handle application-window__resize-handle--${direction}`}
+                data-direction={direction}
+                aria-hidden="true"
+                {...resizeHandlers}
+                />
+        ))}
     </section>
   );
 }
