@@ -1,0 +1,31 @@
+{
+  "title": "System settings",
+  "description": "Personalize your Dionisus experience.",
+  "appearance": {
+    "title": "Appearance",
+    "description": "Choose your preferred system theme.",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": {
+    "title": "Language",
+    "description": "Choose your preferred display language.",
+    "english": "English",
+    "french": "Français"
+  },
+  "desktop": {
+    "title": "Desktop",
+    "resetTitle": "Reset desktop layout",
+    "resetDescription": "Restore desktop icons to their default positions without affecting open applications or other preferences.",
+    "resetButton": "Reset layout"
+  },
+  "system": {
+    "title": "System information",
+    "name": "System",
+    "version": "Version",
+    "environment": "Environment",
+    "developer": "Developer",
+    "type": "Application type",
+    "typeValue": "Interactive desktop portfolio"
+  }
+}

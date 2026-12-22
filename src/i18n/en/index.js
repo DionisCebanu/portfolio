@@ -11,6 +11,7 @@ import webcraft from './webcraft.json';
 import aiSolutions from './aiSolutions.json';
 import resume from './resume.json';
 import contact from './contact.json';
+import settings from './settings.json';
 
 export default {
   common,
@@ -25,5 +26,6 @@ export default {
   webcraft,
   aiSolutions,
   resume,
-  contact
+  contact,
+  settings
 };

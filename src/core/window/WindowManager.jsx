@@ -9,7 +9,9 @@ import {
 
 import ApplicationWindow from './ApplicationWindow';
 
-function WindowManager() {
+function WindowManager({
+  applicationProps = {}
+}) {
   const { t } = useTranslation('desktop');
   const { t: tCommon } = useTranslation('common');
 
@@ -86,11 +88,13 @@ function WindowManager() {
             }}
           >
             {Content ? (
-              <Content />
+            <Content
+                {...(applicationProps[window.id] ?? {})}
+            />
             ) : (
-              <p>
+            <p>
                 {tCommon('window.contentUnavailable')}
-              </p>
+            </p>
             )}
           </ApplicationWindow>
         );

@@ -1,0 +1,58 @@
+/* Dynamic desktop wallpaper */
+
+.desktop {
+  background-image:
+    radial-gradient(
+      ellipse at center,
+      color-mix(
+        in srgb,
+        var(--color-accent) 22%,
+        transparent
+      ),
+      transparent 65%
+    ),
+    radial-gradient(
+      ellipse at center,
+      rgba(124, 98, 190, 0.12),
+      transparent 65%
+    );
+
+  background-size:
+    140% 140%,
+    130% 130%;
+
+  background-position:
+    0% 0%,
+    100% 100%;
+
+  background-repeat: no-repeat;
+
+  animation:
+    desktop-wallpaper-drift
+    24s ease-in-out
+    1 alternate forwards;
+}
+
+/* Subtle wallpaper movement */
+
+@keyframes desktop-wallpaper-drift {
+  from {
+    background-position:
+      0% 0%,
+      100% 100%;
+  }
+
+  to {
+    background-position:
+      100% 25%,
+      0% 75%;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .desktop {
+    animation: none;
+  }
+}

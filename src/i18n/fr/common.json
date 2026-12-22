@@ -4,6 +4,11 @@
     "description": "Technologie. Cybersécurité. Services bancaires."
   },
 
+  "boot": {
+  "loading": "Démarrage de l'environnement de bureau...",
+  "skip": "Ignorer le démarrage"
+  },
+
   "welcome": {
     "title": "Bienvenue dans DionisOS",
     "description": "Découvrez mon portfolio professionnel."

@@ -56,7 +56,13 @@ function App() {
         onOpenApp={handleOpenApp}
       />
 
-      <WindowManager />
+      <WindowManager
+        applicationProps={{
+          settings: {
+            onResetLayout: handleResetLayout,
+          },
+        }}
+      />
 
       {isStartMenuOpen && (
         <StartMenu

@@ -1,0 +1,31 @@
+{
+  "title": "Paramètres du système",
+  "description": "Personnalisez votre expérience Dionisus.",
+  "appearance": {
+    "title": "Apparence",
+    "description": "Choisissez votre thème préféré.",
+    "light": "Clair",
+    "dark": "Sombre"
+  },
+  "language": {
+    "title": "Langue",
+    "description": "Choisissez votre langue d'affichage préférée.",
+    "english": "English",
+    "french": "Français"
+  },
+  "desktop": {
+    "title": "Bureau",
+    "resetTitle": "Réinitialiser le bureau",
+    "resetDescription": "Restaurer les positions par défaut des icônes du bureau sans affecter les applications ouvertes ni les autres préférences.",
+    "resetButton": "Réinitialiser"
+  },
+  "system": {
+    "title": "Informations système",
+    "name": "Système",
+    "version": "Version",
+    "environment": "Environnement",
+    "developer": "Développeur",
+    "type": "Type d'application",
+    "typeValue": "Portfolio interactif de type bureau"
+  }
+}

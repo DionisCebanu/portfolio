@@ -1,0 +1,325 @@
+/* Settings application */
+
+.settings-app {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-lg);
+
+  width: 100%;
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  color: var(--color-text-primary);
+}
+
+/* Application profile */
+
+.settings-app__profile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-md);
+}
+
+.settings-app__profile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 72px;
+  height: 72px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.settings-app__identity {
+  flex: 1 1 180px;
+
+  min-width: 0;
+}
+
+.settings-app__title {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.settings-app__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Shared sections */
+
+.settings-app__section {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  padding-top: var(--spacing-md);
+
+  border-top: 1px solid var(--color-border);
+}
+
+.settings-app__section-title {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-sm);
+
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.settings-app__section-title > svg {
+  flex-shrink: 0;
+
+  color: var(--color-accent);
+}
+
+/* Settings options */
+
+.settings-app__options {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+
+  gap: var(--spacing-md);
+}
+
+.settings-app__option,
+.settings-app__language-option {
+  display: flex;
+
+  gap: var(--spacing-sm);
+
+  min-width: 0;
+
+  padding: var(--spacing-sm);
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font: inherit;
+
+  cursor: pointer;
+}
+
+.settings-app__option {
+  flex-direction: column;
+}
+
+.settings-app__option:hover,
+.settings-app__language-option:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.settings-app__option[data-selected="true"],
+.settings-app__language-option[data-selected="true"] {
+  border-color: var(--color-accent);
+}
+
+/* Theme preview */
+
+.settings-app__theme-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  height: 80px;
+
+  border-radius: var(--radius-md);
+}
+
+.settings-app__theme-preview--light {
+  background-color: #e2e8f0;
+}
+
+.settings-app__theme-preview--dark {
+  background-color: #1e293b;
+}
+
+.settings-app__preview-window {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+
+  width: 75%;
+
+  padding: 10px;
+
+  box-sizing: border-box;
+
+  border-radius: 4px;
+}
+
+.settings-app__theme-preview--light
+.settings-app__preview-window {
+  background-color: #ffffff;
+}
+
+.settings-app__theme-preview--dark
+.settings-app__preview-window {
+  background-color: #334155;
+}
+
+.settings-app__preview-window > div {
+  height: 5px;
+
+  background-color: #94a3b8;
+
+  border-radius: 4px;
+}
+
+.settings-app__preview-window > div:first-child {
+  width: 60%;
+}
+
+.settings-app__preview-window > div:last-child {
+  width: 90%;
+}
+
+/* Option labels */
+
+.settings-app__option-label,
+.settings-app__language-option {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-sm);
+
+  font-size: 0.85rem;
+}
+
+.settings-app__option-label > svg:last-child:not(:first-child),
+.settings-app__language-option > svg {
+  margin-left: auto;
+
+  color: var(--color-accent);
+}
+
+.settings-app__language-option {
+  padding: var(--spacing-md);
+}
+
+/* Reset desktop layout */
+
+.settings-app__reset {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-md);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.settings-app__reset h4 {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.settings-app__reset-button {
+  display: inline-flex;
+  align-items: center;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-sm) var(--spacing-md);
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font: inherit;
+  font-size: 0.8rem;
+
+  cursor: pointer;
+}
+
+.settings-app__reset-button:not(:disabled):hover {
+  border-color: var(--color-accent);
+}
+
+.settings-app__reset-button:disabled {
+  opacity: 0.5;
+
+  cursor: default;
+}
+
+/* System information */
+
+.settings-app__system {
+  display: flex;
+  flex-direction: column;
+
+  margin: 0;
+}
+
+.settings-app__system-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-sm) 0;
+
+  border-bottom: 1px solid var(--color-border);
+
+  font-size: 0.8rem;
+}
+
+.settings-app__system-row:last-child {
+  border-bottom: none;
+}
+
+.settings-app__system-row dt {
+  color: var(--color-text-secondary);
+}
+
+.settings-app__system-row dd {
+  margin: 0;
+
+  font-weight: 500;
+}
+
+/* Keyboard accessibility */
+
+.settings-app__option:focus-visible,
+.settings-app__language-option:focus-visible,
+.settings-app__reset-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

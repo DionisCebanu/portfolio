@@ -4,6 +4,11 @@
     "description": "Technology. Cybersecurity. Banking."
   },
 
+  "boot": {
+  "loading": "Starting desktop environment...",
+  "skip": "Skip startup"
+  },
+
   "welcome": {
     "title": "Welcome to DionisOS",
     "description": "Explore my professional portfolio."

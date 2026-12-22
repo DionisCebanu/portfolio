@@ -1,0 +1,366 @@
+/* ========================================
+   Dionisus startup screen
+======================================== */
+
+.boot-screen {
+  position: fixed;
+
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 40%,
+      rgba(59, 130, 246, 0.16),
+      transparent 45%
+    ),
+    #080f1d;
+
+  color: #f1f5f9;
+}
+
+/* Startup content */
+
+.boot-screen__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 24px;
+
+  padding: 32px;
+
+  text-align: center;
+
+  animation:
+    boot-content-sequence
+    var(--boot-duration, 1400ms)
+    ease-in-out both;
+}
+
+/* ========================================
+   Dionisus logo
+======================================== */
+
+.boot-screen__logo {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 82px;
+  height: 82px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #263f63,
+      #111d32
+    );
+
+  color: #bfdbfe;
+
+  border: 1px solid #5478a7;
+  border-radius: 22px;
+
+  box-shadow:
+    0 0 32px rgba(59, 130, 246, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1;
+
+  animation:
+    boot-logo-appear 650ms
+    cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* First orbital ring */
+
+.boot-screen__logo::before {
+  content: '';
+
+  position: absolute;
+
+  inset: -12px;
+
+  border: 2px solid rgba(96, 165, 250, 0.12);
+  border-top-color: #93c5fd;
+  border-right-color: #60a5fa;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  animation: boot-orbit 1100ms linear infinite;
+}
+
+/* Second orbital ring */
+
+.boot-screen__logo::after {
+  content: '';
+
+  position: absolute;
+
+  inset: -22px;
+
+  border: 1px solid rgba(96, 165, 250, 0.08);
+  border-bottom-color: rgba(147, 197, 253, 0.7);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  animation:
+    boot-orbit-reverse 1800ms linear infinite;
+}
+
+/* ========================================
+   System title
+======================================== */
+
+.boot-screen__title {
+  margin: 12px 0 0;
+
+  color: #f1f5f9;
+
+  font-size: 2rem;
+  font-weight: 500;
+
+  letter-spacing: 5px;
+
+  animation:
+    boot-text-appear 500ms ease-out 150ms both;
+}
+
+/* ========================================
+   Startup progress
+======================================== */
+
+.boot-screen__progress {
+  position: relative;
+
+  width: 180px;
+  height: 3px;
+
+  background-color: #24344c;
+
+  border-radius: 6px;
+
+  overflow: hidden;
+}
+
+.boot-screen__progress-bar {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb,
+      #60a5fa,
+      #bfdbfe
+    );
+
+  border-radius: inherit;
+
+  transform-origin: left;
+
+  animation:
+    boot-progress var(--boot-duration, 1400ms)
+    cubic-bezier(0.25, 0.1, 0.25, 1)
+    both;
+}
+
+/* Moving light effect */
+
+.boot-screen__progress-bar::after {
+  content: '';
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.7),
+      transparent
+    );
+
+  animation:
+    boot-progress-shimmer 700ms
+    ease-in-out infinite;
+}
+
+/* Loading message */
+
+.boot-screen__message {
+  margin: 0;
+
+  color: #94a3b8;
+
+  font-size: 0.75rem;
+
+  letter-spacing: 0.5px;
+
+  animation:
+    boot-text-appear 500ms ease-out 250ms both;
+}
+
+/* ========================================
+   Skip startup
+======================================== */
+
+.boot-screen__skip {
+  position: absolute;
+
+  bottom: 24px;
+  right: 24px;
+
+  padding: 8px 12px;
+
+  background-color: transparent;
+  color: #94a3b8;
+
+  border: 1px solid #334155;
+  border-radius: 6px;
+
+  font: inherit;
+  font-size: 0.75rem;
+
+  cursor: pointer;
+
+  animation:
+    boot-text-appear 400ms ease-out 150ms both;
+}
+
+.boot-screen__skip:hover {
+  color: #f1f5f9;
+  border-color: #64748b;
+}
+
+.boot-screen__skip:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* ========================================
+   Animation definitions
+======================================== */
+
+@keyframes boot-content-sequence {
+  0% {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  20% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  88% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+}
+
+@keyframes boot-logo-appear {
+  from {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes boot-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes boot-orbit-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes boot-text-appear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes boot-progress {
+  0% {
+    transform: scaleX(0);
+  }
+
+  35% {
+    transform: scaleX(0.3);
+  }
+
+  75% {
+    transform: scaleX(0.8);
+  }
+
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes boot-progress-shimmer {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(100%);
+  }
+}
+
+/* ========================================
+   Accessibility
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .boot-screen *,
+  .boot-screen *::before,
+  .boot-screen *::after {
+    animation: none !important;
+  }
+}

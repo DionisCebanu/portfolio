@@ -5,13 +5,16 @@ import './i18n/index.js';
 import App from './App.jsx'
 import ThemeProvider from './context/ThemeProvider.jsx'
 import WindowProvider from './context/WindowProvider.jsx';
+import BootGate from './core/boot/BootGate';
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <ThemeProvider>
       <WindowProvider>
-        <App />
+        <BootGate>
+          <App />
+        </BootGate>
       </WindowProvider>
     </ThemeProvider>
   </StrictMode>,
