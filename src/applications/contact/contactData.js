@@ -1,6 +1,6 @@
 import {
   Mail,
-  Linkedin,
+  BriefcaseBusiness,
 } from 'lucide-react';
 
 export const CONTACT_METHODS = [
@@ -13,7 +13,7 @@ export const CONTACT_METHODS = [
   },
   {
     id: 'linkedin',
-    icon: Linkedin,
+    icon: BriefcaseBusiness,
     value: 'Dionis Cebanu',
     href: 'https://www.linkedin.com/in/dioniscebanu/',
     external: true,
