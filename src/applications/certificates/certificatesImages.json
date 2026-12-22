@@ -1,0 +1,112 @@
+[
+  {
+    "path": "images/certificates/ai&machinelearning.png",
+    "meta": {
+      "title": "Artificial Intelligence & Machine Learning",
+       "issuer": "Google",
+      "alt": {
+        "en": "Artificial Intelligence and Machine Learning certificate",
+        "fr": "Certificat en intelligence artificielle et apprentissage automatique"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/ci&cd.png",
+    "meta": {
+      "title": "Continuous Integration & Continuous Delivery",
+       "issuer": "IBM",
+      "alt": {
+        "en": "Continuous Integration and Continuous Delivery certificate",
+        "fr": "Certificat en intégration et livraison continues"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/cybersecurity.png",
+    "meta": {
+      "title": "Cybersecurity",
+       "issuer": "Google",
+      "alt": {
+        "en": "Cybersecurity certificate",
+        "fr": "Certificat en cybersécurité"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/ibm_machinelearning.png",
+    "meta": {
+      "title": "Machine Learning",
+      "issuer": "IBM",
+      "alt": {
+        "en": "IBM Machine Learning certificate",
+        "fr": "Certificat IBM en apprentissage automatique"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/microservices-ibm.PNG",
+    "meta": {
+      "title": "Microservices",
+      "issuer": "IBM",
+      "alt": {
+        "en": "IBM Microservices certificate",
+        "fr": "Certificat IBM en microservices"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/oop-java.png",
+    "meta": {
+      "title": "Object-Oriented Programming with Java",
+       "issuer": "IBM",
+      "alt": {
+        "en": "Object-Oriented Programming with Java certificate",
+        "fr": "Certificat en programmation orientée objet avec Java"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/python_webdev.png",
+    "meta": {
+      "title": "Web Development with Python",
+       "issuer": "Microsoft",
+      "alt": {
+        "en": "Web Development with Python certificate",
+        "fr": "Certificat en développement Web avec Python"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/python.png",
+    "meta": {
+      "title": "Python Programming",
+      "issuer": "Microsoft",
+      "alt": {
+        "en": "Python Programming certificate",
+        "fr": "Certificat en programmation Python"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/reactnative.png",
+    "meta": {
+      "title": "React Native Development",
+      "issuer": "Meta",
+      "alt": {
+        "en": "React Native Development certificate",
+        "fr": "Certificat en développement avec React Native"
+      }
+    }
+  },
+  {
+    "path": "images/certificates/system-admin-google.png",
+    "meta": {
+      "title": "System Administration",
+      "issuer": "Google",
+      "alt": {
+        "en": "Google System Administration certificate",
+        "fr": "Certificat Google en administration des systèmes"
+      }
+    }
+  }
+]

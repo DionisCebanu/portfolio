@@ -1,0 +1,49 @@
+{
+  "title": "Formation et développement professionnel",
+  "description": "Formation académique, certifications professionnelles et apprentissage continu dans les domaines des technologies, de la cybersécurité et des services financiers.",
+  "categories": {
+    "education": "Formation académique",
+    "achievements": "Distinctions académiques",
+    "financialEducation": "Formation financière"
+  },
+  "status": {
+    "inProgress": "En cours",
+    "completed": "Complété",
+    "awarded": "Décernée",
+    "courseworkCompleted": "Formation théorique complétée"
+  },
+  "records": {
+    "mcgill": {
+      "institution": "Université McGill",
+      "title": "Certificat en cybersécurité appliquée"
+    },
+    "maisonneuve": {
+      "institution": "Collège de Maisonneuve",
+      "title": "AEC — Conception et programmation de sites Web"
+    },
+    "barbara-seal": {
+      "institution": "Université McGill",
+      "title": "Bourse Barbara Seal, CM",
+      "period": "Automne 2026"
+    },
+    "ifc": {
+      "institution": "Institut canadien des valeurs mobilières",
+      "title": "Fonds d'investissement au Canada (IFC)"
+    }
+  },
+  "carousel": {
+    "title": "Certifications professionnelles",
+    "count_one": "{{count}} certificat",
+    "count_other": "{{count}} certificats",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "viewFullSize": "Afficher en taille réelle",
+    "opensNewTab": "S'ouvre dans un nouvel onglet",
+    "defaultTitle": "Certificat professionnel",
+    "defaultAlt": "Image d'un certificat professionnel",
+    "empty": "Aucune image de certificat disponible.",
+    "imageError": "Impossible de charger cette image de certificat.",
+    "position": "Certificat {{current}} sur {{total}}"
+  },
+  "linkedin": "Voir les certifications sur LinkedIn"
+}

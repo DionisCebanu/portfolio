@@ -1,0 +1,49 @@
+{
+  "title": "Academic & Professional Development",
+  "description": "Education, professional credentials and continuous learning across technology, cybersecurity and financial services.",
+  "categories": {
+    "education": "Academic education",
+    "achievements": "Academic achievements",
+    "financialEducation": "Financial education"
+  },
+  "status": {
+    "inProgress": "In progress",
+    "completed": "Completed",
+    "awarded": "Awarded",
+    "courseworkCompleted": "Coursework completed"
+  },
+  "records": {
+    "mcgill": {
+      "institution": "McGill University",
+      "title": "Certificate in Applied Cybersecurity"
+    },
+    "maisonneuve": {
+      "institution": "Collège de Maisonneuve",
+      "title": "AEC — Web Development"
+    },
+    "barbara-seal": {
+      "institution": "McGill University",
+      "title": "Barbara Seal, CM, Scholarship",
+      "period": "Fall 2026"
+    },
+    "ifc": {
+      "institution": "Canadian Securities Institute",
+      "title": "Investment Funds in Canada (IFC)"
+    }
+  },
+  "carousel": {
+    "title": "Professional certificates",
+    "count_one": "{{count}} certificate",
+    "count_other": "{{count}} certificates",
+    "previous": "Previous",
+    "next": "Next",
+    "viewFullSize": "View full size",
+    "opensNewTab": "Opens in a new tab",
+    "defaultTitle": "Professional certificate",
+    "defaultAlt": "Professional certificate image",
+    "empty": "No certificate images available.",
+    "imageError": "This certificate image could not be loaded.",
+    "position": "Certificate {{current}} of {{total}}"
+  },
+  "linkedin": "View credentials on LinkedIn"
+}

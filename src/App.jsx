@@ -8,6 +8,9 @@ import WindowManager from './core/window/WindowManager';
 
 import useWindows from './hooks/useWindows';
 
+import useApplicationDeepLink
+  from './hooks/useApplicationDeepLink';
+
 function App() {
   const desktopIconsRef = useRef(null);
 
@@ -15,6 +18,8 @@ function App() {
     useState(false);
 
   const { openWindow } = useWindows();
+
+  useApplicationDeepLink();
 
   const handleOpenApp = (appId) => {
     openWindow(appId);

@@ -1,0 +1,390 @@
+/* Certificates application */
+
+.certificates-app {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-lg);
+
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  color: var(--color-text-primary);
+}
+
+/* Application header */
+
+.certificates-app__header {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+}
+
+.certificates-app__title {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.certificates-app__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* Shared sections */
+
+.certificates-app__section {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  padding-top: var(--spacing-md);
+
+  border-top: 1px solid var(--color-border);
+}
+
+.certificates-app__section-title {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Education records */
+
+.certificates-app__records {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+}
+
+.certificates-app__record {
+  display: flex;
+  align-items: flex-start;
+
+  gap: var(--spacing-md);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.certificates-app__record-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border-radius: var(--radius-md);
+}
+
+.certificates-app__record-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  flex: 1;
+
+  min-width: 0;
+
+  gap: var(--spacing-xs);
+}
+
+.certificates-app__record-title {
+  margin: 0;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.certificates-app__institution {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+}
+
+.certificates-app__period {
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+}
+
+/* Record status */
+
+.certificates-app__status {
+  display: inline-flex;
+
+  padding: 3px 8px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-secondary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.certificates-app__status[data-status="inProgress"],
+.certificates-app__status[data-status="awarded"] {
+  color: var(--color-accent);
+}
+
+/* Carousel section */
+
+.certificates-app__carousel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-sm);
+}
+
+.certificates-app__count {
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+}
+
+/* Carousel layout */
+
+.certificate-carousel {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  min-width: 0;
+}
+
+.certificate-carousel__slide {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-sm);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+/* Certificate image */
+
+.certificate-carousel__preview {
+  position: relative;
+
+  width: 100%;
+
+  aspect-ratio: 16 / 10;
+
+  max-height: 420px;
+
+  background-color: var(--color-surface-hover);
+
+  border-radius: var(--radius-md);
+
+  overflow: hidden;
+}
+
+.certificate-carousel__image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+/* Full-size preview button */
+
+.certificate-carousel__expand {
+  position: absolute;
+
+  top: var(--spacing-sm);
+  right: var(--spacing-sm);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.certificate-carousel__expand:hover {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+/* Certificate metadata */
+
+.certificate-carousel__details {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-xs);
+
+  padding: var(--spacing-sm);
+}
+
+.certificate-carousel__title {
+  margin: 0;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.certificate-carousel__issuer {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+}
+
+/* Carousel navigation */
+
+.certificate-carousel__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: var(--spacing-sm);
+}
+
+.certificate-carousel__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  cursor: pointer;
+}
+
+.certificate-carousel__button:not(:disabled):hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.certificate-carousel__button:disabled {
+  opacity: 0.4;
+
+  cursor: default;
+}
+
+.certificate-carousel__position {
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* Empty and error states */
+
+.certificate-carousel__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-sm);
+
+  min-height: 160px;
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-secondary);
+
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+
+  text-align: center;
+}
+
+.certificate-carousel__empty p {
+  margin: 0;
+
+  font-size: 0.8rem;
+}
+
+/* LinkedIn credentials link */
+
+.certificates-app__linkedin {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-sm) var(--spacing-md);
+
+  color: var(--color-accent);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font-size: 0.875rem;
+
+  text-decoration: none;
+}
+
+.certificates-app__linkedin:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+/* Keyboard accessibility */
+
+.certificate-carousel__button:focus-visible,
+.certificate-carousel__expand:focus-visible,
+.certificates-app__linkedin:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

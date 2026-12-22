@@ -6,6 +6,7 @@ import about from './about.json';
 import projects from './projects.json';
 import cybersecurity from './cybersecurity.json';
 import banking from './banking.json';
+import certificates from './certificates.json';
 
 export default {
   common,
@@ -15,5 +16,6 @@ export default {
   about,
   projects,
   cybersecurity,
-  banking
+  banking,
+  certificates
 };
