@@ -1,12 +1,17 @@
 import { useTranslation } from 'react-i18next';
 
 import useWindows from '../../hooks/useWindows';
+
 import { getAppById } from '../appRegistry';
+import {
+  getAppContentById
+} from '../appContentRegistry';
 
 import ApplicationWindow from './ApplicationWindow';
 
 function WindowManager() {
   const { t } = useTranslation('desktop');
+  const { t: tCommon } = useTranslation('common');
 
   const {
     windows,
@@ -28,10 +33,13 @@ function WindowManager() {
           return null;
         }
 
+        const Content = getAppContentById(window.id);
+
         return (
           <ApplicationWindow
             key={window.id}
             windowId={window.id}
+
             title={t(application.labelKey)}
             icon={application.icon}
 
@@ -53,30 +61,37 @@ function WindowManager() {
             onMaximize={() =>
               toggleMaximizeWindow(window.id)
             }
+
             onMove={moveWindow}
             onResize={resizeWindow}
 
             style={{
-                left: window.isMaximized
-                    ? 0
-                    : window.position.x,
+              left: window.isMaximized
+                ? 0
+                : window.position.x,
 
-                top: window.isMaximized
-                    ? 0
-                    : window.position.y,
+              top: window.isMaximized
+                ? 0
+                : window.position.y,
 
-                width: window.isMaximized
-                    ? '100%'
-                    : window.size.width,
+              width: window.isMaximized
+                ? '100%'
+                : window.size.width,
 
-                height: window.isMaximized
-                    ? '100%'
-                    : window.size.height,
+              height: window.isMaximized
+                ? '100%'
+                : window.size.height,
 
-                '--window-layer': window.layer,
+              '--window-layer': window.layer,
             }}
           >
-            <h2>{t(application.labelKey)}</h2>
+            {Content ? (
+              <Content />
+            ) : (
+              <p>
+                {tCommon('window.contentUnavailable')}
+              </p>
+            )}
           </ApplicationWindow>
         );
       })}
