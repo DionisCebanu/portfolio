@@ -1,0 +1,284 @@
+/* WebCraft application */
+
+.webcraft-app {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-lg);
+
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  color: var(--color-text-primary);
+}
+
+/* Professional profile */
+
+.webcraft-app__profile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-md);
+}
+
+.webcraft-app__profile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 80px;
+  height: 80px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.webcraft-app__identity {
+  flex: 1 1 180px;
+
+  min-width: 0;
+}
+
+.webcraft-app__title {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.webcraft-app__subtitle,
+.webcraft-app__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.webcraft-app__subtitle {
+  margin-top: var(--spacing-xs);
+}
+
+/* WebCraft website link */
+
+.webcraft-app__website-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+
+  border-radius: var(--radius-md);
+
+  font-size: 0.875rem;
+  font-weight: 500;
+
+  text-decoration: none;
+}
+
+.webcraft-app__website-link:hover {
+  opacity: 0.9;
+}
+
+/* Shared sections */
+
+.webcraft-app__section {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  padding-top: var(--spacing-md);
+
+  border-top: 1px solid var(--color-border);
+}
+
+.webcraft-app__section-title {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Services */
+
+.webcraft-app__services {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+
+  gap: var(--spacing-sm);
+}
+
+.webcraft-app__service {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+
+  min-width: 0;
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.webcraft-app__service > svg {
+  color: var(--color-accent);
+}
+
+.webcraft-app__service h4 {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.webcraft-app__service p {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Selected projects */
+
+.webcraft-app__projects {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+}
+
+.webcraft-app__project {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-md);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  text-decoration: none;
+}
+
+.webcraft-app__project:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+.webcraft-app__project-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 40px;
+  height: 40px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border-radius: var(--radius-md);
+}
+
+.webcraft-app__project-content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  min-width: 0;
+
+  gap: var(--spacing-xs);
+}
+
+.webcraft-app__project-content h4 {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.webcraft-app__project-content p {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+.webcraft-app__project > svg {
+  flex-shrink: 0;
+
+  color: var(--color-accent);
+}
+
+/* Navigation to all projects */
+
+.webcraft-app__all-projects {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font: inherit;
+
+  cursor: pointer;
+}
+
+.webcraft-app__all-projects:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+/* Keyboard accessibility */
+
+.webcraft-app__website-link:focus-visible,
+.webcraft-app__project:focus-visible,
+.webcraft-app__all-projects:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

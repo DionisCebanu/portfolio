@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "title": "Artificial Intelligence & Intelligent Solutions",
+    "subtitle": "AI integration, machine learning and intelligent automation",
+    "description": "Exploring the integration of artificial intelligence into modern software applications, with interests in conversational systems, machine learning, business automation and intelligent digital solutions."
+  },
+  "featured": {
+    "title": "Featured AI project",
+    "description": "An AI-powered conversational application exploring natural language interactions through a modern web interface.",
+    "launch": "Launch Mini AI Chat",
+    "opensNewTab": "Opens in a new tab"
+  },
+  "areas": {
+    "title": "Areas of focus",
+    "conversational-ai": {
+      "title": "Conversational AI",
+      "description": "Intelligent assistants, chatbots and natural language interactions."
+    },
+    "machine-learning": {
+      "title": "Machine Learning",
+      "description": "Exploring data-driven models, pattern recognition and predictive systems."
+    },
+    "automation": {
+      "title": "Intelligent Automation",
+      "description": "Exploring AI-assisted workflows and opportunities to simplify repetitive business processes."
+    },
+    "integration": {
+      "title": "AI Integration",
+      "description": "Connecting artificial intelligence capabilities with modern software applications and digital services."
+    }
+  },
+  "education": {
+    "title": "AI & Machine Learning Certificates",
+    "description": "Explore related professional education and certificates."
+  },
+  "projects": {
+    "viewAll": "Explore all projects"
+  }
+}

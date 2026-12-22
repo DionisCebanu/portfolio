@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "title": "Intelligence artificielle et solutions intelligentes",
+    "subtitle": "Intégration de l'IA, apprentissage automatique et automatisation intelligente",
+    "description": "Exploration de l'intégration de l'intelligence artificielle dans les applications logicielles modernes, avec un intérêt pour les systèmes conversationnels, l'apprentissage automatique, l'automatisation des processus d'affaires et les solutions numériques intelligentes."
+  },
+  "featured": {
+    "title": "Projet d'intelligence artificielle",
+    "description": "Une application conversationnelle alimentée par l'intelligence artificielle, explorant les interactions en langage naturel à travers une interface Web moderne.",
+    "launch": "Lancer Mini AI Chat",
+    "opensNewTab": "S'ouvre dans un nouvel onglet"
+  },
+  "areas": {
+    "title": "Domaines d'intérêt",
+    "conversational-ai": {
+      "title": "IA conversationnelle",
+      "description": "Assistants intelligents, agents conversationnels et interactions en langage naturel."
+    },
+    "machine-learning": {
+      "title": "Apprentissage automatique",
+      "description": "Exploration des modèles fondés sur les données, de la reconnaissance de motifs et des systèmes prédictifs."
+    },
+    "automation": {
+      "title": "Automatisation intelligente",
+      "description": "Exploration des processus assistés par l'intelligence artificielle et des possibilités de simplification des tâches répétitives."
+    },
+    "integration": {
+      "title": "Intégration de l'IA",
+      "description": "Intégration des capacités de l'intelligence artificielle dans les applications logicielles modernes et les services numériques."
+    }
+  },
+  "education": {
+    "title": "Certifications en IA et apprentissage automatique",
+    "description": "Découvrez mes formations professionnelles et certifications dans ces domaines."
+  },
+  "projects": {
+    "viewAll": "Explorer tous les projets"
+  }
+}

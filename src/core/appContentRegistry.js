@@ -3,6 +3,8 @@ import Projects from '../applications/projects/Projects';
 import Cybersecurity from '../applications/cybersecurity/Cybersecurity';
 import Banking from '../applications/banking/Banking';
 import Certificates from '../applications/certificates/Certificates';
+import Webcraft from '../applications/webcraft/Webcraft';
+import AISolutions from '../applications/ai-solutions/AISolutions';
 
 export const APP_CONTENT_REGISTRY = {
   about: About,
@@ -10,6 +12,8 @@ export const APP_CONTENT_REGISTRY = {
   cybersecurity: Cybersecurity,
   banking: Banking,
   certificates: Certificates,
+  webcraft: Webcraft,
+  'ai-solutions': AISolutions,
 };
 
 export function getAppContentById(appId) {

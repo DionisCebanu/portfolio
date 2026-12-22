@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "name": "WebCraft",
+    "title": "Web Design, Development & Digital Solutions",
+    "description": "Customized digital solutions designed to help businesses establish their online presence, improve customer experiences and streamline business processes."
+  },
+  "visitWebsite": "Visit WebCraft",
+  "services": {
+    "title": "Services",
+    "website-development": {
+      "title": "Website Development",
+      "description": "Responsive, accessible and modern websites tailored to business requirements."
+    },
+    "business-applications": {
+      "title": "Business Applications",
+      "description": "Customized web applications and dashboards designed to support business operations."
+    },
+    "ecommerce": {
+      "title": "E-commerce Solutions",
+      "description": "Digital storefronts, product catalogues and online shopping experiences."
+    },
+    "digital-transformation": {
+      "title": "Digital Transformation",
+      "description": "Technology-driven solutions to simplify workflows and improve operational efficiency."
+    },
+    "design": {
+      "title": "UI/UX Design",
+      "description": "Intuitive, accessible and visually consistent digital interfaces."
+    },
+    "technical-support": {
+      "title": "Technical Support",
+      "description": "Website maintenance, troubleshooting and ongoing technical improvements."
+    }
+  },
+  "projects": {
+    "title": "Selected projects",
+    "viewAll": "Explore all projects",
+    "visitProject": "Visit project"
+  },
+  "opensNewTab": "Opens in a new tab"
+}

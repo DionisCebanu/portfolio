@@ -1,0 +1,41 @@
+{
+  "profile": {
+    "name": "WebCraft",
+    "title": "Conception Web, développement et solutions numériques",
+    "description": "Des solutions numériques personnalisées conçues pour aider les entreprises à développer leur présence en ligne, à améliorer l'expérience client et à optimiser leurs processus d'affaires."
+  },
+  "visitWebsite": "Visiter WebCraft",
+  "services": {
+    "title": "Services",
+    "website-development": {
+      "title": "Développement Web",
+      "description": "Des sites Web modernes, adaptatifs et accessibles, adaptés aux besoins des entreprises."
+    },
+    "business-applications": {
+      "title": "Applications d'affaires",
+      "description": "Des applications Web et des tableaux de bord personnalisés pour soutenir les activités des entreprises."
+    },
+    "ecommerce": {
+      "title": "Solutions de commerce électronique",
+      "description": "Boutiques en ligne, catalogues de produits et expériences d'achat numériques."
+    },
+    "digital-transformation": {
+      "title": "Transformation numérique",
+      "description": "Des solutions technologiques pour simplifier les processus et améliorer l'efficacité opérationnelle."
+    },
+    "design": {
+      "title": "Conception UI/UX",
+      "description": "Des interfaces numériques intuitives, accessibles et visuellement cohérentes."
+    },
+    "technical-support": {
+      "title": "Soutien technique",
+      "description": "Maintenance de sites Web, résolution de problèmes et améliorations techniques continues."
+    }
+  },
+  "projects": {
+    "title": "Sélection de projets",
+    "viewAll": "Explorer tous les projets",
+    "visitProject": "Visiter le projet"
+  },
+  "opensNewTab": "S'ouvre dans un nouvel onglet"
+}

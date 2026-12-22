@@ -4,6 +4,7 @@ import useWindows from './useWindows';
 
 const APPLICATION_DEEP_LINKS = {
   '#certifications': 'certificates',
+  '#ai-solutions': 'ai-solutions',
 };
 
 function useApplicationDeepLink() {

@@ -7,6 +7,8 @@ import projects from './projects.json';
 import cybersecurity from './cybersecurity.json';
 import banking from './banking.json';
 import certificates from './certificates.json';
+import webcraft from './webcraft.json';
+import aiSolutions from './aiSolutions.json';
 
 export default {
   common,
@@ -17,5 +19,7 @@ export default {
   projects,
   cybersecurity,
   banking,
-  certificates
+  certificates,
+  webcraft,
+  aiSolutions
 };
