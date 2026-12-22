@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "name": "Dionis Cebanu",
+    "title": "Professionnel des technologies et des services financiers",
+    "location": "Montréal, Canada",
+    "description": "Je combine une expérience en développement logiciel, une formation en cybersécurité et une expérience professionnelle dans le secteur bancaire canadien, avec un intérêt pour la création de solutions numériques sécurisées, fiables et centrées sur les utilisateurs."
+  },
+  "expertise": {
+    "title": "Domaines d'intérêt",
+    "development": {
+      "title": "Développement logiciel",
+      "description": "Applications et solutions numériques"
+    },
+    "cybersecurity": {
+      "title": "Cybersécurité",
+      "description": "Sécurité, réseaux et systèmes"
+    },
+    "banking": {
+      "title": "Services bancaires",
+      "description": "Services financiers et banque numérique"
+    }
+  },
+  "background": {
+    "title": "Parcours professionnel et académique",
+    "td": {
+      "name": "TD Canada Trust",
+      "description": "Représentant du service à la clientèle EasyLine"
+    },
+    "mcgill": {
+      "name": "Université McGill",
+      "description": "Certificat en cybersécurité appliquée",
+      "status": "En cours"
+    },
+    "maisonneuve": {
+      "name": "Collège de Maisonneuve",
+      "description": "AEC — Conception et programmation de sites Web"
+    }
+  }
+}

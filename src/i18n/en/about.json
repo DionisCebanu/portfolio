@@ -1,0 +1,39 @@
+{
+  "profile": {
+    "name": "Dionis Cebanu",
+    "title": "Technology & Financial Services Professional",
+    "location": "Montréal, Canada",
+    "description": "Combining software development experience, cybersecurity education and professional experience in Canadian banking, with an interest in building secure, reliable and user-focused digital solutions."
+  },
+  "expertise": {
+    "title": "Areas of focus",
+    "development": {
+      "title": "Software Development",
+      "description": "Applications and digital solutions"
+    },
+    "cybersecurity": {
+      "title": "Cybersecurity",
+      "description": "Security, networks and systems"
+    },
+    "banking": {
+      "title": "Banking",
+      "description": "Financial services and digital banking"
+    }
+  },
+  "background": {
+    "title": "Professional background",
+    "td": {
+      "name": "TD Canada Trust",
+      "description": "EasyLine Customer Service Representative"
+    },
+    "mcgill": {
+      "name": "McGill University",
+      "description": "Certificate in Applied Cybersecurity",
+      "status": "In progress"
+    },
+    "maisonneuve": {
+      "name": "Collège de Maisonneuve",
+      "description": "AEC — Web Development"
+    }
+  }
+}
