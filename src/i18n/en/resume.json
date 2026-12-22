@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "name": "Dionis Cebanu",
+    "title": "Technology & Financial Services Professional",
+    "location": "Montréal, Canada"
+  },
+  "download": {
+    "label": "Download Resume",
+    "unavailable": "The PDF resume is not currently available in this language."
+  },
+  "summary": {
+    "title": "Professional summary",
+    "description": "Technology professional combining software development experience, cybersecurity education and professional experience in the Canadian banking industry. Academic and practical background in modern web technologies, infrastructure, networking and financial services, with a strong interest in secure digital systems, cloud computing, data technology and artificial intelligence."
+  },
+  "experience": {
+    "title": "Professional experience",
+    "banking": {
+      "responsibilities": [
+        "Provide bilingual support across personal banking products, financial transactions and digital banking services.",
+        "Apply customer authentication, privacy and compliance procedures while identifying potential fraud and scam indicators."
+      ]
+    },
+    "development": {
+      "title": "Software Development & Client Projects",
+      "responsibilities": [
+        "Develop web applications and customized digital solutions for business-oriented projects.",
+        "Design responsive interfaces and implement application functionality using modern software technologies."
+      ]
+    }
+  },
+  "education": {
+    "title": "Education"
+  },
+  "skills": {
+    "title": "Technical skills",
+    "programming": "Programming languages",
+    "frameworks": "Frameworks & libraries",
+    "infrastructure": "Systems & infrastructure",
+    "tools": "Development tools"
+  },
+  "languages": {
+    "title": "Languages",
+    "english": "English",
+    "french": "French"
+  },
+  "portfolio": {
+    "title": "Explore my portfolio",
+    "projects": "Software Development & Projects",
+    "certificates": "Certificates & Education",
+    "cybersecurity": "Cybersecurity",
+    "banking": "Banking"
+  }
+}

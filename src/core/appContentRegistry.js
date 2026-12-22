@@ -5,6 +5,7 @@ import Banking from '../applications/banking/Banking';
 import Certificates from '../applications/certificates/Certificates';
 import Webcraft from '../applications/webcraft/Webcraft';
 import AISolutions from '../applications/ai-solutions/AISolutions';
+import Resume from '../applications/resume/Resume';
 
 export const APP_CONTENT_REGISTRY = {
   about: About,
@@ -14,6 +15,7 @@ export const APP_CONTENT_REGISTRY = {
   certificates: Certificates,
   webcraft: Webcraft,
   'ai-solutions': AISolutions,
+  resume: Resume,
 };
 
 export function getAppContentById(appId) {

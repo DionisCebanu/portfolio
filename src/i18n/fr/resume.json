@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "name": "Dionis Cebanu",
+    "title": "Professionnel des technologies et des services financiers",
+    "location": "Montréal, Canada"
+  },
+  "download": {
+    "label": "Télécharger le CV",
+    "unavailable": "Le CV au format PDF n'est pas actuellement disponible dans cette langue."
+  },
+  "summary": {
+    "title": "Profil professionnel",
+    "description": "Professionnel des technologies combinant une expérience en développement logiciel, une formation en cybersécurité et une expérience professionnelle dans le secteur bancaire canadien. Parcours académique et pratique dans les technologies Web modernes, les infrastructures, les réseaux et les services financiers, avec un intérêt marqué pour les systèmes numériques sécurisés, l'infonuagique, les technologies de données et l'intelligence artificielle."
+  },
+  "experience": {
+    "title": "Expérience professionnelle",
+    "banking": {
+      "responsibilities": [
+        "Fournir un soutien bilingue concernant les produits bancaires personnels, les transactions financières et les services bancaires numériques.",
+        "Appliquer les procédures d'authentification, de confidentialité et de conformité, tout en identifiant les signes potentiels de fraude et d'arnaque."
+      ]
+    },
+    "development": {
+      "title": "Développement logiciel et projets clients",
+      "responsibilities": [
+        "Développer des applications Web et des solutions numériques personnalisées pour des projets d'affaires.",
+        "Concevoir des interfaces adaptatives et implémenter des fonctionnalités à l'aide de technologies logicielles modernes."
+      ]
+    }
+  },
+  "education": {
+    "title": "Formation"
+  },
+  "skills": {
+    "title": "Compétences techniques",
+    "programming": "Langages de programmation",
+    "frameworks": "Cadres de développement et bibliothèques",
+    "infrastructure": "Systèmes et infrastructures",
+    "tools": "Outils de développement"
+  },
+  "languages": {
+    "title": "Langues",
+    "english": "Anglais",
+    "french": "Français"
+  },
+  "portfolio": {
+    "title": "Explorer mon portfolio",
+    "projects": "Développement logiciel et projets",
+    "certificates": "Certifications et formation",
+    "cybersecurity": "Cybersécurité",
+    "banking": "Services bancaires"
+  }
+}

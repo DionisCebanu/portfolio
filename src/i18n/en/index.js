@@ -9,6 +9,7 @@ import banking from './banking.json';
 import certificates from './certificates.json';
 import webcraft from './webcraft.json';
 import aiSolutions from './aiSolutions.json';
+import resume from './resume.json';
 
 export default {
   common,
@@ -21,5 +22,6 @@ export default {
   banking,
   certificates,
   webcraft,
-  aiSolutions
+  aiSolutions,
+  resume
 };
