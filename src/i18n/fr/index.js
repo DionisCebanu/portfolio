@@ -10,6 +10,7 @@ import certificates from './certificates.json';
 import webcraft from './webcraft.json';
 import aiSolutions from './aiSolutions.json';
 import resume from './resume.json';
+import contact from './contact.json';
 
 export default {
   common,
@@ -23,5 +24,6 @@ export default {
   certificates,
   webcraft,
   aiSolutions,
-  resume
+  resume,
+  contact
 };

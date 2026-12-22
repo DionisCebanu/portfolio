@@ -1,0 +1,17 @@
+{
+  "title": "Prenons contact",
+  "subtitle": "Opportunités professionnelles et collaboration",
+  "description": "N'hésitez pas à me contacter au sujet d'opportunités professionnelles, de projets technologiques ou de collaborations potentielles.",
+  "location": "Montréal, Canada",
+  "methods": {
+    "email": {
+      "title": "Courriel",
+      "description": "Envoyez-moi un courriel"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Échangeons sur le plan professionnel"
+    }
+  },
+  "opensNewTab": "S'ouvre dans un nouvel onglet"
+}

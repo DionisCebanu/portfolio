@@ -6,6 +6,7 @@ import Certificates from '../applications/certificates/Certificates';
 import Webcraft from '../applications/webcraft/Webcraft';
 import AISolutions from '../applications/ai-solutions/AISolutions';
 import Resume from '../applications/resume/Resume';
+import Contact from '../applications/contact/Contact';
 
 export const APP_CONTENT_REGISTRY = {
   about: About,
@@ -16,6 +17,7 @@ export const APP_CONTENT_REGISTRY = {
   webcraft: Webcraft,
   'ai-solutions': AISolutions,
   resume: Resume,
+  contact: Contact,
 };
 
 export function getAppContentById(appId) {

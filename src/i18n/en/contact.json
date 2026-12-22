@@ -1,0 +1,17 @@
+{
+  "title": "Let's connect",
+  "subtitle": "Professional opportunities and collaboration",
+  "description": "Feel free to contact me regarding professional opportunities, technology projects or potential collaborations.",
+  "location": "Montréal, Canada",
+  "methods": {
+    "email": {
+      "title": "Email",
+      "description": "Send me an email"
+    },
+    "linkedin": {
+      "title": "LinkedIn",
+      "description": "Connect with me professionally"
+    }
+  },
+  "opensNewTab": "Opens in a new tab"
+}
