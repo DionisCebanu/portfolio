@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "title": "Banking & Financial Technology",
+    "subtitle": "Financial services, digital banking and customer protection",
+    "description": "Combining professional experience in Canadian banking with a background in software development and cybersecurity. My interests include digital financial services, secure banking systems, customer protection and technology-driven solutions for the financial industry."
+  },
+  "experience": {
+    "title": "Professional experience",
+    "company": "TD Canada Trust",
+    "position": "EasyLine Customer Service Representative",
+    "period": "December 2025 – Present",
+    "description": "Providing bilingual customer support across personal banking services, account inquiries, financial transactions and digital banking, while following authentication, privacy and compliance procedures."
+  },
+  "areas": {
+    "title": "Areas of experience",
+    "personal-banking": {
+      "title": "Personal Banking",
+      "description": "Personal accounts, credit cards, banking transactions and customer service."
+    },
+    "digital-banking": {
+      "title": "Digital Banking",
+      "description": "Online and mobile banking assistance, digital transactions and customer troubleshooting."
+    },
+    "customer-protection": {
+      "title": "Customer Protection",
+      "description": "Customer authentication, fraud and scam awareness, privacy and information protection."
+    }
+  },
+  "education": {
+    "title": "Financial education",
+    "institution": "Canadian Securities Institute",
+    "program": "Investment Funds in Canada (IFC)",
+    "status": "Coursework completed",
+    "description": "Foundational knowledge of investment funds, financial markets, investment products, risk management and the Canadian financial services environment."
+  },
+  "projects": {
+    "title": "Financial technology projects",
+    "visitProject": "Visit project",
+    "opensNewTab": "Opens in a new tab",
+    "disclaimer": "These independent portfolio projects simulate banking and financial services workflows. They are not affiliated with TD or operated as real financial institutions."
+  }
+}

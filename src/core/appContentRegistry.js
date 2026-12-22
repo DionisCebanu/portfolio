@@ -1,11 +1,13 @@
 import About from '../applications/about/About';
 import Projects from '../applications/projects/Projects';
 import Cybersecurity from '../applications/cybersecurity/Cybersecurity';
+import Banking from '../applications/banking/Banking';
 
 export const APP_CONTENT_REGISTRY = {
   about: About,
   projects: Projects,
   cybersecurity: Cybersecurity,
+  banking: Banking,
 };
 
 export function getAppContentById(appId) {

@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "title": "Services bancaires et technologies financières",
+    "subtitle": "Services financiers, banque numérique et protection de la clientèle",
+    "description": "Je combine une expérience professionnelle dans le secteur bancaire canadien avec une formation en développement logiciel et en cybersécurité. Mes intérêts portent sur les services financiers numériques, la sécurité des systèmes bancaires, la protection de la clientèle et les solutions technologiques destinées au secteur financier."
+  },
+  "experience": {
+    "title": "Expérience professionnelle",
+    "company": "TD Canada Trust",
+    "position": "Représentant du service à la clientèle EasyLine",
+    "period": "Décembre 2025 – Aujourd'hui",
+    "description": "Service à la clientèle bilingue dans le domaine des services bancaires personnels, des demandes liées aux comptes, des transactions financières et des services bancaires numériques, dans le respect des procédures d'authentification, de confidentialité et de conformité."
+  },
+  "areas": {
+    "title": "Domaines d'expérience",
+    "personal-banking": {
+      "title": "Services bancaires personnels",
+      "description": "Comptes personnels, cartes de crédit, transactions bancaires et service à la clientèle."
+    },
+    "digital-banking": {
+      "title": "Services bancaires numériques",
+      "description": "Assistance bancaire en ligne et mobile, transactions numériques et résolution de problèmes."
+    },
+    "customer-protection": {
+      "title": "Protection de la clientèle",
+      "description": "Authentification des clients, sensibilisation à la fraude et aux arnaques, confidentialité et protection de l'information."
+    }
+  },
+  "education": {
+    "title": "Formation financière",
+    "institution": "Institut canadien des valeurs mobilières",
+    "program": "Fonds d'investissement au Canada (IFC)",
+    "status": "Formation théorique complétée",
+    "description": "Connaissances fondamentales des fonds d'investissement, des marchés financiers, des produits de placement, de la gestion des risques et du secteur canadien des services financiers."
+  },
+  "projects": {
+    "title": "Projets de technologies financières",
+    "visitProject": "Visiter le projet",
+    "opensNewTab": "S'ouvre dans un nouvel onglet",
+    "disclaimer": "Ces projets de portfolio indépendants simulent des processus bancaires et financiers. Ils ne sont pas affiliés à TD et ne constituent pas de véritables institutions financières."
+  }
+}

@@ -40,7 +40,7 @@ i18n
 
     supportedLngs: SUPPORTED_LANGUAGES,
 
-    ns: ['common', 'desktop', 'taskbar', 'startMenu', 'about', 'projects'],
+    ns: ['common', 'desktop', 'taskbar', 'startMenu', 'about', 'projects', 'cybersecurity', 'banking'],
 
     defaultNS: 'common',
 

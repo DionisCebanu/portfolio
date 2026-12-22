@@ -5,6 +5,7 @@ import startMenu from './startMenu.json';
 import about from './about.json';
 import projects from './projects.json';
 import cybersecurity from './cybersecurity.json';
+import banking from './banking.json';
 
 export default {
   common,
@@ -13,5 +14,6 @@ export default {
   startMenu,
   about,
   projects,
-  cybersecurity
+  cybersecurity,
+  banking
 };
