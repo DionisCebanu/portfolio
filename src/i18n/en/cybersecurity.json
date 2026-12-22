@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "title": "Applied Cybersecurity",
+    "subtitle": "Infrastructure, network security and information protection",
+    "description": "Developing cybersecurity expertise through academic studies, practical infrastructure laboratories and professional experience in the financial services industry. My interests include protecting information, securing digital systems and improving the reliability of technology solutions."
+  },
+  "education": {
+    "institution": "McGill University",
+    "program": "Certificate in Applied Cybersecurity",
+    "status": "In progress"
+  },
+  "areas": {
+    "title": "Technical knowledge",
+    "systems": {
+      "title": "Systems Administration",
+      "description": "Windows Server, Linux, user management, permissions and network services."
+    },
+    "networking": {
+      "title": "Networking",
+      "description": "Network architecture, subnetting, routing, switching and connectivity troubleshooting."
+    },
+    "security": {
+      "title": "Security Controls",
+      "description": "Continuing studies in access control, defence methods and information protection."
+    }
+  },
+  "labs": {
+    "title": "Practical laboratory experience",
+    "server-infrastructure": {
+      "title": "Windows & Linux infrastructure",
+      "description": "Configuration and administration of Windows Server and Ubuntu environments, including user accounts, group permissions, shared resources, remote administration, web services and database deployment."
+    },
+    "network-infrastructure": {
+      "title": "Network infrastructure design",
+      "description": "Design and configuration of interconnected networks using Cisco Packet Tracer, including IPv4 addressing, subnetting, static routing, dynamic routing, DHCP, VLANs and connectivity validation."
+    }
+  },
+  "certifications": {
+    "title": "Education & Certifications",
+    "description": "Explore my academic background and professional certifications."
+  }
+}

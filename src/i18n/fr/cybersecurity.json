@@ -1,0 +1,42 @@
+{
+  "profile": {
+    "title": "Cybersécurité appliquée",
+    "subtitle": "Infrastructure, sécurité des réseaux et protection de l'information",
+    "description": "Je développe mes compétences en cybersécurité grâce à mes études, à des laboratoires pratiques en infrastructure informatique et à mon expérience professionnelle dans le secteur des services financiers. Mes intérêts portent sur la protection de l'information, la sécurisation des systèmes numériques et l'amélioration de la fiabilité des solutions technologiques."
+  },
+  "education": {
+    "institution": "Université McGill",
+    "program": "Certificat en cybersécurité appliquée",
+    "status": "En cours"
+  },
+  "areas": {
+    "title": "Connaissances techniques",
+    "systems": {
+      "title": "Administration des systèmes",
+      "description": "Windows Server, Linux, gestion des utilisateurs, permissions et services réseau."
+    },
+    "networking": {
+      "title": "Réseaux informatiques",
+      "description": "Architecture réseau, sous-réseaux, routage, commutation et résolution des problèmes de connectivité."
+    },
+    "security": {
+      "title": "Contrôles de sécurité",
+      "description": "Formation continue en contrôle d'accès, méthodes de défense et protection de l'information."
+    }
+  },
+  "labs": {
+    "title": "Expérience pratique en laboratoire",
+    "server-infrastructure": {
+      "title": "Infrastructure Windows et Linux",
+      "description": "Configuration et administration d'environnements Windows Server et Ubuntu, notamment les comptes utilisateurs, les permissions de groupe, les ressources partagées, l'administration à distance, les services Web et le déploiement de bases de données."
+    },
+    "network-infrastructure": {
+      "title": "Conception d'infrastructures réseau",
+      "description": "Conception et configuration de réseaux interconnectés avec Cisco Packet Tracer, incluant l'adressage IPv4, les sous-réseaux, le routage statique et dynamique, DHCP, les VLAN et la validation de la connectivité."
+    }
+  },
+  "certifications": {
+    "title": "Formation et certifications",
+    "description": "Découvrez mon parcours académique et mes certifications professionnelles."
+  }
+}

@@ -4,6 +4,7 @@ import taskbar from './taskbar.json';
 import startMenu from './startMenu.json';
 import about from './about.json';
 import projects from './projects.json';
+import cybersecurity from './cybersecurity.json';
 
 export default {
   common,
@@ -11,5 +12,6 @@ export default {
   taskbar,
   startMenu,
   about,
-  projects
+  projects,
+  cybersecurity
 };

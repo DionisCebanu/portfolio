@@ -1,0 +1,349 @@
+/* Cybersecurity application */
+
+.cybersecurity-app {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-lg);
+
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  color: var(--color-text-primary);
+}
+
+/* Professional profile */
+
+.cybersecurity-app__profile {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-md);
+}
+
+.cybersecurity-app__profile-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 80px;
+  height: 80px;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+}
+
+.cybersecurity-app__identity {
+  flex: 1 1 180px;
+
+  min-width: 0;
+}
+
+.cybersecurity-app__title {
+  margin: 0;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.cybersecurity-app__subtitle,
+.cybersecurity-app__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.cybersecurity-app__subtitle {
+  margin-top: var(--spacing-xs);
+}
+
+/* Academic background */
+
+.cybersecurity-app__education {
+  display: flex;
+  align-items: flex-start;
+
+  gap: var(--spacing-md);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.cybersecurity-app__education-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border-radius: var(--radius-md);
+}
+
+.cybersecurity-app__education-content {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.cybersecurity-app__education-content h4 {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.cybersecurity-app__education-content p {
+  margin: var(--spacing-xs) 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.cybersecurity-app__status {
+  color: var(--color-accent);
+
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Shared sections */
+
+.cybersecurity-app__section {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  padding-top: var(--spacing-md);
+
+  border-top: 1px solid var(--color-border);
+}
+
+.cybersecurity-app__section-title {
+  margin: 0;
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* Technical knowledge */
+
+.cybersecurity-app__areas {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(min(100%, 170px), 1fr));
+
+  gap: var(--spacing-sm);
+}
+
+.cybersecurity-app__area {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+
+  min-width: 0;
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.cybersecurity-app__area > svg {
+  color: var(--color-accent);
+}
+
+.cybersecurity-app__area h4 {
+  margin: 0;
+
+  font-size: 0.875rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.cybersecurity-app__area p {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+  line-height: 1.6;
+
+  overflow-wrap: anywhere;
+}
+
+/* Laboratory projects */
+
+.cybersecurity-app__labs {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+}
+
+.cybersecurity-app__lab {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.cybersecurity-app__lab-header {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-sm);
+}
+
+.cybersecurity-app__lab-header > svg {
+  flex-shrink: 0;
+
+  color: var(--color-accent);
+}
+
+.cybersecurity-app__lab-header h4 {
+  margin: 0;
+
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cybersecurity-app__lab-description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Technology tags */
+
+.cybersecurity-app__technologies {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-xs);
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.cybersecurity-app__technologies li {
+  max-width: 100%;
+
+  padding: 4px 8px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-secondary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font-size: 0.7rem;
+
+  overflow-wrap: anywhere;
+}
+
+/* Certificates navigation */
+
+.cybersecurity-app__certifications {
+  display: flex;
+  align-items: center;
+
+  gap: var(--spacing-md);
+
+  width: 100%;
+
+  padding: var(--spacing-md);
+
+  box-sizing: border-box;
+
+  background-color: var(--color-surface);
+  color: var(--color-accent);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font: inherit;
+  text-align: left;
+
+  cursor: pointer;
+}
+
+.cybersecurity-app__certifications > svg {
+  flex-shrink: 0;
+}
+
+.cybersecurity-app__certifications-content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+  min-width: 0;
+
+  gap: var(--spacing-xs);
+}
+
+.cybersecurity-app__certifications-title {
+  color: var(--color-text-primary);
+
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.cybersecurity-app__certifications-description {
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+
+.cybersecurity-app__certifications:hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+.cybersecurity-app__certifications:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
