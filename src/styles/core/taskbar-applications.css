@@ -1,0 +1,105 @@
+.taskbar-applications {
+  display: flex;
+  align-items: center;
+
+  justify-content: flex-start;
+  justify-content: safe center;
+
+  flex: 1;
+
+  min-width: 0;
+  height: 100%;
+
+  gap: 4px;
+
+  box-sizing: border-box;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: thin;
+}
+
+/* Individual running application */
+
+.taskbar-applications__item {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 40px;
+  height: 36px;
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+
+  background-color: transparent;
+  color: var(--color-text-primary);
+
+  cursor: pointer;
+}
+
+/* Hover state */
+
+.taskbar-applications__item:hover {
+  background-color: var(--color-border);
+}
+
+/* Active application */
+
+.taskbar-applications__item[data-state="active"] {
+  background-color: var(--color-surface);
+  border-color: var(--color-border);
+}
+
+/* Minimized application */
+
+.taskbar-applications__item[data-state="minimized"] > svg {
+  opacity: 0.6;
+}
+
+/* Running application indicator */
+
+.taskbar-applications__indicator {
+  position: absolute;
+
+  bottom: 2px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 10px;
+  height: 3px;
+
+  border-radius: 4px;
+
+  background-color: var(--color-text-secondary);
+}
+
+/* Active indicator */
+
+.taskbar-applications__item[data-state="active"]
+.taskbar-applications__indicator {
+  width: 20px;
+
+  background-color: var(--color-accent);
+}
+
+/* Minimized indicator */
+
+.taskbar-applications__item[data-state="minimized"]
+.taskbar-applications__indicator {
+  width: 4px;
+  height: 4px;
+}
+
+/* Keyboard accessibility */
+
+.taskbar-applications__item:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}

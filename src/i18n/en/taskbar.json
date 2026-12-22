@@ -13,5 +13,7 @@
     "switchToEnglish": "Switch to English",
     "switchToFrench": "Switch to French",
     "resetLayout": "Reset desktop layout"
-  }
+  },
+  
+  "runningApplications": "Running applications"
 }

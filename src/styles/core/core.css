@@ -4,5 +4,6 @@
 @import './desktop.css';
 @import './desktop-icon.css';
 @import './taskbar.css';
+@import './taskbar-applications.css';
 @import './start-menu.css';
 @import './window.css';

@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 
 import TaskbarButton from './TaskbarButton';
 import TaskbarSystemControls from './TaskbarSystemControls';
+import TaskbarApplications from './TaskbarApplications';
 
 export default function Taskbar({
   onStartClick,
@@ -33,7 +34,7 @@ export default function Taskbar({
       </div>
 
       <div className="taskbar__center">
-        {/* Future pinned and running applications */}
+        <TaskbarApplications />
       </div>
 
       <div className="taskbar__right">

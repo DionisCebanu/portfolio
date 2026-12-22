@@ -13,5 +13,7 @@
     "switchToEnglish": "Passer à l’anglais",
     "switchToFrench": "Passer au français",
     "resetLayout": "Réinitialiser le bureau"
-  }
+  },
+  
+  "runningApplications": "Applications en cours"
 }
