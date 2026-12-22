@@ -1,0 +1,63 @@
+{
+  "title": "Project portfolio",
+  "description": "A collection of applications and digital solutions developed across multiple industries.",
+  "count_one": "{{count}} project",
+  "count_other": "{{count}} projects",
+  "selectProject": "Select a project",
+  "previous": "Previous",
+  "next": "Next",
+  "visitProject": "Visit project",
+  "opensNewTab": "Opens in a new tab",
+  "position": "Project {{current}} of {{total}}",
+  "empty": "No projects available.",
+  "items": {
+    "northshield-agent": {
+      "description": "Customer Management & Banking Relationship Dashboard"
+    },
+    "dio-motors": {
+      "description": "Automotive Sales & Vehicle Management Platform"
+    },
+    "northshield-bank": {
+      "description": "Digital Banking & Financial Services Platform"
+    },
+    "viart": {
+      "description": "Digital Creative & Visual Experience Platform"
+    },
+    "qcmd": {
+      "description": "Community Platform Connecting Moldovans in Quebec"
+    },
+    "mini-ai-chat": {
+      "description": "AI-Powered Conversational Assistant"
+    },
+    "webcraft": {
+      "description": "Web Design, Development & Digital Solutions"
+    },
+    "chalets": {
+      "description": "Chalet Rentals & Cozy Accommodation Booking"
+    },
+    "raden-dental": {
+      "description": "Modern Dental Care & Clinic Services"
+    },
+    "event-awesome": {
+      "description": "Event Discovery, Planning & Management Platform"
+    },
+    "norok": {
+      "description": "Restaurant Website & Digital Dining Experience"
+    },
+    "filmix": {
+      "description": "Digital Movie & Entertainment Platform"
+    },
+    "le-botocoin": {
+      "description": "African Beignets & Food Business in Montreal"
+    },
+    "vino": {
+      "description": "Online Wine Cellar Management Platform"
+    },
+    "digital-orto": {
+      "description": "Restaurant Website & Online Dining Experience"
+    },
+    "autoventa": {
+      "description": "Automotive Marketplace & Vehicle Sales Platform"
+    }
+  }
+}

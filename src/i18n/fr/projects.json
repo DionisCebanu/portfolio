@@ -1,0 +1,63 @@
+{
+  "title": "Portfolio de projets",
+  "description": "Une collection d'applications et de solutions numériques développées pour différents secteurs d'activité.",
+  "count_one": "{{count}} projet",
+  "count_other": "{{count}} projets",
+  "selectProject": "Sélectionner un projet",
+  "previous": "Précédent",
+  "next": "Suivant",
+  "visitProject": "Visiter le projet",
+  "opensNewTab": "S'ouvre dans un nouvel onglet",
+  "position": "Projet {{current}} sur {{total}}",
+  "empty": "Aucun projet disponible.",
+  "items": {
+    "northshield-agent": {
+      "description": "Tableau de bord de gestion de la clientèle et des relations bancaires"
+    },
+    "dio-motors": {
+      "description": "Plateforme de vente automobile et de gestion des véhicules"
+    },
+    "northshield-bank": {
+      "description": "Plateforme bancaire numérique et de services financiers"
+    },
+    "viart": {
+      "description": "Plateforme de création numérique et d'expériences visuelles"
+    },
+    "qcmd": {
+      "description": "Plateforme communautaire reliant les Moldaves du Québec"
+    },
+    "mini-ai-chat": {
+      "description": "Assistant conversationnel alimenté par l'intelligence artificielle"
+    },
+    "webcraft": {
+      "description": "Conception Web, développement et solutions numériques"
+    },
+    "chalets": {
+      "description": "Plateforme de location de chalets et de réservation d'hébergements"
+    },
+    "raden-dental": {
+      "description": "Soins dentaires modernes et services cliniques"
+    },
+    "event-awesome": {
+      "description": "Plateforme de découverte, de planification et de gestion d'événements"
+    },
+    "norok": {
+      "description": "Site Web de restaurant et expérience culinaire numérique"
+    },
+    "filmix": {
+      "description": "Plateforme numérique de cinéma et de divertissement"
+    },
+    "le-botocoin": {
+      "description": "Beignets africains et entreprise alimentaire à Montréal"
+    },
+    "vino": {
+      "description": "Plateforme de gestion de cave à vin en ligne"
+    },
+    "digital-orto": {
+      "description": "Site Web de restaurant et expérience culinaire en ligne"
+    },
+    "autoventa": {
+      "description": "Marketplace automobile et plateforme de vente de véhicules"
+    }
+  }
+}

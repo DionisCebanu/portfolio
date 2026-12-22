@@ -1,0 +1,225 @@
+/* Projects application */
+
+.projects-app {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 0 auto;
+
+  color: var(--color-text-primary);
+}
+
+/* Application header */
+
+.projects-app__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-sm);
+}
+
+.projects-app__title {
+  margin: 0;
+
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.projects-app__count {
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+}
+
+.projects-app__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* Project selector */
+
+.projects-app__selector {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-xs);
+
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.projects-app__select {
+  width: 100%;
+  min-width: 0;
+
+  padding: var(--spacing-sm);
+
+  box-sizing: border-box;
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font: inherit;
+}
+
+/* Carousel container */
+
+.projects-app__carousel {
+  min-width: 0;
+}
+
+/* Individual project card */
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-md);
+
+  padding: var(--spacing-md);
+
+  background-color: var(--color-surface);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.project-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 96px;
+
+  background-color: var(--color-surface-hover);
+  color: var(--color-accent);
+
+  border-radius: var(--radius-md);
+}
+
+.project-card__content {
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-xs);
+
+  min-width: 0;
+}
+
+.project-card__title {
+  margin: 0;
+
+  font-size: 1.125rem;
+  font-weight: 600;
+
+  overflow-wrap: anywhere;
+}
+
+.project-card__description {
+  margin: 0;
+
+  color: var(--color-text-secondary);
+
+  font-size: 0.875rem;
+  line-height: 1.6;
+
+  overflow-wrap: anywhere;
+}
+
+/* Project website link */
+
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-sm);
+
+  padding: var(--spacing-sm) var(--spacing-md);
+
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+
+  border-radius: var(--radius-md);
+
+  font-size: 0.875rem;
+  font-weight: 500;
+
+  text-decoration: none;
+}
+
+.project-card__link:hover {
+  opacity: 0.9;
+}
+
+/* Carousel navigation */
+
+.projects-app__navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: var(--spacing-sm);
+}
+
+.projects-app__navigation-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: var(--spacing-xs);
+
+  padding: var(--spacing-sm);
+
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  font-size: 0.8rem;
+
+  cursor: pointer;
+}
+
+.projects-app__navigation-button:not(:disabled):hover {
+  background-color: var(--color-surface-hover);
+  border-color: var(--color-accent);
+}
+
+.projects-app__navigation-button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.projects-app__position {
+  color: var(--color-text-secondary);
+
+  font-size: 0.75rem;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keyboard accessibility */
+
+.projects-app__select:focus-visible,
+.projects-app__navigation-button:focus-visible,
+.project-card__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
